@@ -1,0 +1,869 @@
+{
+  "CDHT GDKTPL 12 CTST (Ruot ITB 17.02.25).pdf": {
+    "file": "CDHT GDKTPL 12 CTST (Ruot ITB 17.02.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "CHUYÊN ĐỀ 1: PHÁT TRIỂN KINH TẾ VÀ SỰ BIẾN ĐỔI VĂN HÓA, XÃ HỘI",
+        "lesson": null,
+        "page_number": 5
+      },
+      {
+        "topic": "CHUYÊN ĐỀ 2: MỘT SỐ VẤN ĐỀ VỀ LUẬT DOANH NGHIỆP",
+        "lesson": null,
+        "page_number": 16
+      },
+      {
+        "topic": "CHUYÊN ĐỀ 3: VIỆT NAM TRONG TIẾN TRÌNH HỘI NHẬP KINH TẾ QUỐC TẾ",
+        "lesson": null,
+        "page_number": 31
+      }
+    ]
+  },
+  "SHS Dao duc 1 CTST (Ruot ITB 25.2.25).pdf": {
+    "file": "SHS Dao duc 1 CTST (Ruot ITB 25.2.25).pdf",
+    "toc_page_index": 4,
+    "items": [
+      {
+        "topic": "Chủ đề: Yêu thương gia đình",
+        "lesson": "Bài 1: Mái ấm gia đình",
+        "page_number": 6
+      },
+      {
+        "topic": "Chủ đề: Quan tâm, chăm sóc người thân trong gia đình",
+        "lesson": "Bài 2: Quan tâm, chăm sóc ông bà, cha mẹ",
+        "page_number": 10
+      },
+      {
+        "topic": "Chủ đề: Quan tâm, chăm sóc người thân trong gia đình",
+        "lesson": "Bài 3: Anh chị em quan tâm, giúp đỡ nhau",
+        "page_number": 14
+      },
+      {
+        "topic": "Chủ đề: Tự giác làm việc của mình",
+        "lesson": "Bài 4: Tự giác làm việc ở trường",
+        "page_number": 18
+      },
+      {
+        "topic": "Chủ đề: Tự giác làm việc của mình",
+        "lesson": "Bài 5: Tự giác làm việc ở nhà",
+        "page_number": 22
+      },
+      {
+        "topic": "Chủ đề: Thật thà",
+        "lesson": "Bài 6: Không nói dối và biết nhận lỗi",
+        "page_number": 25
+      },
+      {
+        "topic": "Chủ đề: Thật thà",
+        "lesson": "Bài 7: Không tự ý lấy và sử dụng đồ dùng của người khác",
+        "page_number": 29
+      },
+      {
+        "topic": "Chủ đề: Thật thà",
+        "lesson": "Bài 8: Trả lại của rơi",
+        "page_number": 32
+      },
+      {
+        "topic": "Chủ đề: Sinh hoạt nề nếp",
+        "lesson": "Bài 9: Sinh hoạt nề nếp",
+        "page_number": 36
+      },
+      {
+        "topic": "Chủ đề: Thực hiện nội quy trường, lớp",
+        "lesson": "Bài 10: Cùng thực hiện nội quy trường, lớp",
+        "page_number": 40
+      },
+      {
+        "topic": "Chủ đề: Tự chăm sóc bản thân",
+        "lesson": "Bài 11: Tự chăm sóc bản thân",
+        "page_number": 44
+      },
+      {
+        "topic": "Chủ đề: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 12: Phòng, tránh dưới nước",
+        "page_number": 48
+      },
+      {
+        "topic": "Chủ đề: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 13: Phòng, tránh tai nạn trong sinh hoạt",
+        "page_number": 53
+      },
+      {
+        "topic": "Chủ đề: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 14: Phòng, tránh tai nạn giao thông",
+        "page_number": 59
+      }
+    ]
+  },
+  "SHS Dao duc 2 CTST (Ruot ITB 25.2.25).pdf": {
+    "file": "SHS Dao duc 2 CTST (Ruot ITB 25.2.25).pdf",
+    "toc_page_index": 4,
+    "items": [
+      {
+      "topic": "QUÝ TRỌNG THỜI GIAN",
+      "lesson": "Bài 1: QUÝ TRỌNG THỜI GIAN",
+      "page_number": 6
+      },
+      {
+      "topic": "NHẬN LỖI VÀ SỬA LỖI",
+      "lesson": "Bài 2: NHẬN LỖI VÀ SỬA LỖI",
+      "page_number": 10
+      },
+      {
+      "topic": "BẢO QUẢN ĐỒ DÙNG CÁ NHÂN VÀ GIA ĐÌNH",
+      "lesson": "Bài 3: BẢO QUẢN ĐỒ DÙNG CÁ NHÂN",
+      "page_number": 14
+      },
+      {
+      "topic": "BẢO QUẢN ĐỒ DÙNG CÁ NHÂN VÀ GIA ĐÌNH",
+      "lesson": "Bài 4: BẢO QUẢN ĐỒ DÙNG GIA ĐÌNH",
+      "page_number": 18
+      },
+      {
+      "topic": "KÍNH TRỌNG THẦY GIÁO, CÔ GIÁO VÀ YÊU QUÝ BẠN BÈ",
+      "lesson": "Bài 5: KÍNH TRỌNG THẦY GIÁO, CÔ GIÁO",
+      "page_number": 22
+      },
+      {
+      "topic": "KÍNH TRỌNG THẦY GIÁO, CÔ GIÁO VÀ YÊU QUÝ BẠN BÈ",
+      "lesson": "Bài 6: YÊU QUÝ BẠN BÈ",
+      "page_number": 27
+      },
+      {
+      "topic": "KÍNH TRỌNG THẦY GIÁO, CÔ GIÁO VÀ YÊU QUÝ BẠN BÈ",
+      "lesson": "Bài 7: QUAN TÂM, GIÚP ĐỠ BẠN",
+      "page_number": 31
+      },
+      {
+      "topic": "KÍNH TRỌNG THẦY GIÁO, CÔ GIÁO VÀ YÊU QUÝ BẠN BÈ",
+      "lesson": "Bài 8: CHIA SẺ YÊU THƯƠNG",
+      "page_number": 35
+      },
+      {
+      "topic": "THỂ HIỆN CẢM XÚC BẢN THÂN",
+      "lesson": "Bài 9: NHỮNG SẮC MÀU CẢM XÚC",
+      "page_number": 38
+      },
+      {
+      "topic": "THỂ HIỆN CẢM XÚC BẢN THÂN",
+      "lesson": "Bài 10: KIỀM CHẾ CẢM XÚC TIÊU CỰC",
+      "page_number": 42
+      },
+      {
+      "topic": "TÌM KIẾM SỰ HỖ TRỢ",
+      "lesson": "Bài 11: TÌM KIẾM SỰ HỖ TRỢ KHI Ở NHÀ, Ở TRƯỜNG",
+      "page_number": 46
+      },
+      {
+      "topic": "TÌM KIẾM SỰ HỖ TRỢ",
+      "lesson": "Bài 12: TÌM KIẾM SỰ HỖ TRỢ KHI Ở NƠI CÔNG CỘNG",
+      "page_number": 52
+      },
+      {
+      "topic": "QUÊ HƯƠNG EM",
+      "lesson": "Bài 13: EM YÊU QUÊ HƯƠNG",
+      "page_number": 56
+      },
+      {
+      "topic": "QUÊ HƯƠNG EM",
+      "lesson": "Bài 14: GIỮ GÌN CẢNH ĐẸP QUÊ HƯƠNG",
+      "page_number": 60
+      },
+      {
+      "topic": "TUÂN THỦ QUY ĐỊNH NƠI CÔNG CỘNG",
+      "lesson": "Bài 15: THỰC HIỆN QUY ĐỊNH NƠI CÔNG CỘNG",
+      "page_number": 64
+      }
+    ]
+  },
+  "SHS DAO DUC 3 CTST (Ruot ITB 4.2.25).pdf": {
+    "file": "SHS DAO DUC 3 CTST (Ruot ITB 4.2.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+      "topic": "TUÂN THỦ QUY TẮC AN TOÀN GIAO THÔNG",
+      "lesson": "Bài 1: AN TOÀN GIAO THÔNG KHI ĐI BỘ",
+      "page_number": 6
+      },
+      {
+      "topic": "TUÂN THỦ QUY TẮC AN TOÀN GIAO THÔNG",
+      "lesson": "Bài 2: AN TOÀN KHI ĐI TRÊN CÁC PHƯƠNG TIỆN GIAO THÔNG",
+      "page_number": 10
+      },
+      {
+      "topic": "HAM HỌC HỎI",
+      "lesson": "Bài 3: EM HAM HỌC HỎI",
+      "page_number": 14
+      },
+      {
+      "topic": "TÍCH CỰC HOÀN THÀNH NHIỆM VỤ",
+      "lesson": "Bài 4: TÍCH CỰC HOÀN THÀNH NHIỆM VỤ Ở NHÀ",
+      "page_number": 18
+      },
+      {
+      "topic": "TÍCH CỰC HOÀN THÀNH NHIỆM VỤ",
+      "lesson": "Bài 5: TÍCH CỰC HOÀN THÀNH NHIỆM VỤ Ở LỚP, Ở TRƯỜNG",
+      "page_number": 23
+      },
+      {
+      "topic": "GIỮ LỜI HỨA",
+      "lesson": "Bài 6: EM GIỮ LỜI HỨA",
+      "page_number": 28
+      },
+      {
+      "topic": "QUAN TÂM ĐẾN HÀNG XÓM LÁNG GIỀNG",
+      "lesson": "Bài 7: QUAN TÂM ĐẾN HÀNG XÓM LÁNG GIỀNG",
+      "page_number": 34
+      },
+      {
+      "topic": "KHÁM PHÁ BẢN THÂN",
+      "lesson": "Bài 8: KHÁM PHÁ ĐIỂM MẠNH, ĐIỂM YẾU CỦA BẢN THÂN",
+      "page_number": 38
+      },
+      {
+      "topic": "KHÁM PHÁ BẢN THÂN",
+      "lesson": "Bài 9: PHÁT HUY ĐIỂM MẠNH, KHẮC PHỤC ĐIỂM YẾU CỦA BẢN THÂN",
+      "page_number": 42
+      },
+      {
+      "topic": "XỬ LÍ BẤT HOÀ VỚI BẠN BÈ",
+      "lesson": "Bài 10: EM NHẬN BIẾT BẤT HOÀ VỚI BẠN",
+      "page_number": 46
+      },
+      {
+      "topic": "XỬ LÍ BẤT HOÀ VỚI BẠN BÈ",
+      "lesson": "Bài 11: EM XỬ LÍ BẤT HOÀ VỚI BẠN BÈ",
+      "page_number": 50
+      },
+      {
+      "topic": "EM YÊU TỔ QUỐC VIỆT NAM",
+      "lesson": "Bài 12: VIỆT NAM TƯƠI ĐẸP",
+      "page_number": 54
+      },
+      {
+      "topic": "EM YÊU TỔ QUỐC VIỆT NAM",
+      "lesson": "Bài 13: VIỆT NAM TRÊN ĐÀ PHÁT TRIỂN",
+      "page_number": 58
+      },
+      {
+      "topic": "EM YÊU TỔ QUỐC VIỆT NAM",
+      "lesson": "Bài 14: TỰ HÀO TRUYỀN THỐNG VIỆT NAM",
+      "page_number": 62
+      }
+    ]
+  },
+  "SHS DAO DUC 4 CTST (Ruot ITB 12.03.25).pdf": {
+    "file": "SHS DAO DUC 4 CTST (Ruot ITB 12.03.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+      "topic": "BIẾT ƠN NGƯỜI LAO ĐỘNG",
+      "lesson": "Bài 1: NGƯỜI LAO ĐỘNG QUANH EM",
+      "page_number": 6
+      },
+      {
+      "topic": "BIẾT ƠN NGƯỜI LAO ĐỘNG",
+      "lesson": "Bài 2: EM BIẾT ƠN NGƯỜI LAO ĐỘNG",
+      "page_number": 10
+      },
+      {
+      "topic": "CẢM THÔNG, GIÚP ĐỠ NGƯỜI GẶP KHÓ KHĂN",
+      "lesson": "Bài 3: EM CẢM THÔNG, GIÚP ĐỠ NGƯỜI GẶP KHÓ KHĂN",
+      "page_number": 16
+      },
+      {
+      "topic": "YÊU LAO ĐỘNG",
+      "lesson": "Bài 4: EM YÊU LAO ĐỘNG",
+      "page_number": 21
+      },
+      {
+      "topic": "YÊU LAO ĐỘNG",
+      "lesson": "Bài 5: EM TÍCH CỰC THAM GIA LAO ĐỘNG",
+      "page_number": 25
+      },
+      {
+      "topic": "TÔN TRỌNG TÀI SẢN CỦA NGƯỜI KHÁC",
+      "lesson": "Bài 6: EM TÔN TRỌNG TÀI SẢN CỦA NGƯỜI KHÁC",
+      "page_number": 29
+      },
+      {
+      "topic": "BẢO VỆ CỦA CÔNG",
+      "lesson": "Bài 7: EM BẢO VỆ CỦA CÔNG",
+      "page_number": 34
+      },
+      {
+      "topic": "THIẾT LẬP VÀ DUY TRÌ QUAN HỆ BẠN BÈ",
+      "lesson": "Bài 8: EM THIẾT LẬP QUAN HỆ BẠN BÈ",
+      "page_number": 39
+      },
+      {
+      "topic": "THIẾT LẬP VÀ DUY TRÌ QUAN HỆ BẠN BÈ",
+      "lesson": "Bài 9: EM DUY TRÌ QUAN HỆ BẠN BÈ",
+      "page_number": 44
+      },
+      {
+      "topic": "QUÝ TRỌNG ĐỒNG TIỀN",
+      "lesson": "Bài 10: EM QUÝ TRỌNG ĐỒNG TIỀN",
+      "page_number": 49
+      },
+      {
+      "topic": "QUYỀN VÀ BỔN PHẬN TRẺ EM",
+      "lesson": "Bài 11: QUYỀN TRẺ EM",
+      "page_number": 55
+      },
+      {
+      "topic": "QUYỀN VÀ BỔN PHẬN TRẺ EM",
+      "lesson": "Bài 12: BỔN PHẬN CỦA TRẺ EM",
+      "page_number": 60
+      }
+    ]
+  },
+  "SHS DAO DUC 5 CTST (Ruot ITB 22.01.25).pdf": {
+    "file": "SHS DAO DUC 5 CTST (Ruot ITB 22.01.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+      "topic": "BIẾT ƠN NHỮNG NGƯỜI CÓ CÔNG VỚI QUÊ HƯƠNG, ĐẤT NƯỚC",
+      "lesson": "Bài 1: NGƯỜI CÓ CÔNG VỚI QUÊ HƯƠNG, ĐẤT NƯỚC",
+      "page_number": 6
+      },
+      {
+      "topic": "BIẾT ƠN NHỮNG NGƯỜI CÓ CÔNG VỚI QUÊ HƯƠNG, ĐẤT NƯỚC",
+      "lesson": "Bài 2: EM BIẾT ƠN NGƯỜI CÓ CÔNG VỚI QUÊ HƯƠNG, ĐẤT NƯỚC",
+      "page_number": 10
+      },
+      {
+      "topic": "TÔN TRỌNG SỰ KHÁC BIỆT CỦA NGƯỜI KHÁC",
+      "lesson": "Bài 3: EM TÔN TRỌNG SỰ KHÁC BIỆT CỦA NGƯỜI KHÁC",
+      "page_number": 16
+      },
+      {
+      "topic": "VƯỢT QUA KHÓ KHĂN",
+      "lesson": "Bài 4: EM NHẬN BIẾT KHÓ KHĂN TRONG HỌC TẬP VÀ CUỘC SỐNG",
+      "page_number": 22
+      },
+      {
+      "topic": "VƯỢT QUA KHÓ KHĂN",
+      "lesson": "Bài 5: EM VƯỢT QUA KHÓ KHĂN TRONG HỌC TẬP VÀ CUỘC SỐNG",
+      "page_number": 26
+      },
+      {
+      "topic": "BẢO VỆ CÁI ĐÚNG, CÁI TỐT",
+      "lesson": "Bài 6: EM BẢO VỆ CÁI ĐÚNG, CÁI TỐT",
+      "page_number": 30
+      },
+      {
+      "topic": "BẢO VỆ MÔI TRƯỜNG SỐNG",
+      "lesson": "Bài 7: MÔI TRƯỜNG SỐNG QUANH EM",
+      "page_number": 35
+      },
+      {
+      "topic": "BẢO VỆ MÔI TRƯỜNG SỐNG",
+      "lesson": "Bài 8: EM BẢO VỆ MÔI TRƯỜNG",
+      "page_number": 39
+      },
+      {
+      "topic": "LẬP KẾ HOẠCH CÁ NHÂN",
+      "lesson": "Bài 9: EM LẬP KẾ HOẠCH CÁ NHÂN",
+      "page_number": 43
+      },
+      {
+      "topic": "PHÒNG, TRÁNH XÂM HẠI",
+      "lesson": "Bài 10: EM NHẬN DIỆN BIỂU HIỆN XÂM HẠI",
+      "page_number": 49
+      },
+      {
+      "topic": "PHÒNG, TRÁNH XÂM HẠI",
+      "lesson": "Bài 11: EM CHỦ ĐỘNG PHÒNG, TRÁNH XÂM HẠI",
+      "page_number": 53
+      },
+      {
+      "topic": "SỬ DỤNG TIỀN HỢP LÍ",
+      "lesson": "Bài 12: EM SỬ DỤNG TIỀN HỢP LÍ",
+      "page_number": 59
+      }
+    ]
+  },
+  "SHS GDCD 8 CTST (Ruot ITB 13.2.2025).pdf": {
+    "file": "SHS GDCD 8 CTST (Ruot ITB 13.2.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": null,
+        "lesson": "Bài 1: Tự hào về truyền thống dân tộc Việt Nam",
+        "page_number": 5
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 2: Tôn trọng sự đa dạng của các dân tộc",
+        "page_number": 10
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 3: Lao động cần cù, sáng tạo",
+        "page_number": 17
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 4: Bảo vệ lẽ phải",
+        "page_number": 22
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 5: Bảo vệ môi trường và tài nguyên thiên nhiên",
+        "page_number": 27
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 6: Xác định mục tiêu cá nhân",
+        "page_number": 35
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 7: Phòng, chống bạo lực gia đình",
+        "page_number": 41
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 8: Lập kế hoạch chi tiêu",
+        "page_number": 49
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 9: Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại",
+        "page_number": 54
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 10: Quyền và nghĩa vụ lao động của công dân",
+        "page_number": 64
+      }
+    ]
+  },
+  "SHS GDCD 9 CTST BAN 2 (Ruot ITB 15.03.25).pdf": {
+    "file": "SHS GDCD 9 CTST BAN 2 (Ruot ITB 15.03.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": null,
+        "lesson": "Bài 1: Sống có lý tưởng",
+        "page_number": 5
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 2: Khoan dung",
+        "page_number": 11
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 3: Tích cực tham gia các hoạt động cộng đồng",
+        "page_number": 16
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 4: Khách quan và công bằng",
+        "page_number": 21
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 5: Bảo vệ hòa bình",
+        "page_number": 27
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 6: Quản lý thời gian hiệu quả",
+        "page_number": 33
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 7: Thích ứng với thay đổi",
+        "page_number": 38
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 8: Tiêu dùng thông minh",
+        "page_number": 43
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 9: Vi phạm pháp luật và trách nhiệm pháp lý",
+        "page_number": 48
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 10: Quyền tự do kinh doanh và nghĩa vụ nộp thuế",
+        "page_number": 54
+      }
+    ]
+  },
+  "SHS Giao duc cong dan 6 CTST (Ruot ITB 4.2.25).pdf": {
+    "file": "SHS Giao duc cong dan 6 CTST (Ruot ITB 4.2.25).pdf",
+    "toc_page_index": 1,
+    "items": [
+      {
+        "topic": null,
+        "lesson": "Bài 1: TỰ HÀO VỀ TRUYỀN THỐNG GIA ĐÌNH, DÒNG HỌ",
+        "page_number": 5
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 2: YÊU THƯƠNG CON NGƯỜI",
+        "page_number": 8
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 3: SIÊNG NĂNG, KIẾN TRÍ",
+        "page_number": 12
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 4: TÔN TRỌNG SỰ THẬT",
+        "page_number": 20
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 5: TỰ LẬP",
+        "page_number": 24
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 6: TỰ NHẬN THỨC BẢN THÂN",
+        "page_number": 28
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 7: ỨNG PHÓ VỚI TÌNH HUỐNG NGUY HIỂM",
+        "page_number": 31
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 8: TIẾT KIỆM",
+        "page_number": 34
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 9: CÔNG DÂN NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "page_number": 34
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 10: QUYỀN VÀ NGHĨA VỤ CƠ BẢN CỦA CÔNG DÂN VIỆT NAM",
+        "page_number": 39
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 11: QUYỀN CƠ BẢN CỦA TRẺ EM",
+        "page_number": 44
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 12: THỰC HIỆN QUYỀN TRẺ EM",
+        "page_number": 48
+      }
+    ]
+  },
+  "SHS Giao duc cong dan 7 CTST (Ruot ITB 19.2.25).pdf": {
+    "file": "SHS Giao duc cong dan 7 CTST (Ruot ITB 19.2.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": null,
+        "lesson": "Bài 1: Tự hào về truyền thống quê hương",
+        "page_number": 5
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 2: Quan tâm, cảm thông và chia sẻ",
+        "page_number": 11
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 3: Học tập tự giác, tích cực",
+        "page_number": 16
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 4: Giữ chữ tín",
+        "page_number": 21
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 5: Bảo tồn di sản văn hóa",
+        "page_number": 27
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 6: Nhận diện tình huống gây căng thẳng",
+        "page_number": 32
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 7: Ứng phó với tâm lý căng thẳng",
+        "page_number": 36
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 8: Phòng, chống bạo lực học đường",
+        "page_number": 41
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 9: Quản lí tiền",
+        "page_number": 48
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 10: Nguyên nhân, hậu quả của tệ nạn xã hội",
+        "page_number": 52
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 11: Phòng, chống tệ nạn xã hội",
+        "page_number": 56
+      },
+      {
+        "topic": null,
+        "lesson": "Bài 12: Quyền và nghĩa vụ của công dân trong gia đình",
+        "page_number": 61
+      }
+    ]
+  },
+  "SHS GIAO DUC KINH TE PHAP LUAT 11 CTST (ruot ITB 20.01.25).pdf": {
+    "file": "SHS GIAO DUC KINH TE PHAP LUAT 11 CTST (ruot ITB 20.01.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+      "topic": "CẠNH TRANH, CUNG, CẦU TRONG KINH TẾ THỊ TRƯỜNG",
+      "lesson": "Bài 1: Cạnh tranh trong kinh tế thị trường",
+      "page_number": 6
+      },
+      {
+      "topic": "CẠNH TRANH, CUNG, CẦU TRONG KINH TẾ THỊ TRƯỜNG",
+      "lesson": "Bài 2: Cung – cầu trong kinh tế thị trường",
+      "page_number": 12
+      },
+      {
+      "topic": "LẠM PHÁT, THẤT NGHIỆP",
+      "lesson": "Bài 3: Lạm phát trong kinh tế thị trường",
+      "page_number": 19
+      },
+      {
+      "topic": "LẠM PHÁT, THẤT NGHIỆP",
+      "lesson": "Bài 4: Thất nghiệp trong kinh tế thị trường",
+      "page_number": 26
+      },
+      {
+      "topic": "THỊ TRƯỜNG LAO ĐỘNG, VIỆC LÀM",
+      "lesson": "Bài 5: Thị trường lao động, việc làm",
+      "page_number": 34
+      },
+      {
+      "topic": "Ý TƯỞNG, CƠ HỘI KINH DOANH VÀ CÁC NĂNG LỰC CẦN THIẾT CỦA NGƯỜI KINH DOANH",
+      "lesson": "Bài 6: Ý tưởng và cơ hội kinh doanh",
+      "page_number": 43
+      },
+      {
+      "topic": "Ý TƯỞNG, CƠ HỘI KINH DOANH VÀ CÁC NĂNG LỰC CẦN THIẾT CỦA NGƯỜI KINH DOANH",
+      "lesson": "Bài 7: Năng lực cần thiết của người kinh doanh",
+      "page_number": 50
+      },
+      {
+      "topic": "ĐẠO ĐỨC KINH DOANH",
+      "lesson": "Bài 8: Đạo đức kinh doanh",
+      "page_number": 54
+      },
+      {
+      "topic": "VĂN HOÁ TIÊU DÙNG",
+      "lesson": "Bài 9: Văn hoá tiêu dùng",
+      "page_number": 60
+      },
+      {
+      "topic": "QUYỀN BÌNH ĐẲNG CỦA CÔNG DÂN",
+      "lesson": "Bài 10: Quyền bình đẳng của công dân trước pháp luật",
+      "page_number": 70
+      },
+      {
+      "topic": "QUYỀN BÌNH ĐẲNG CỦA CÔNG DÂN",
+      "lesson": "Bài 11: Bình đẳng giới",
+      "page_number": 78
+      },
+      {
+      "topic": "QUYỀN BÌNH ĐẲNG CỦA CÔNG DÂN",
+      "lesson": "Bài 12: Quyền bình đẳng giữa các dân tộc, tôn giáo",
+      "page_number": 89
+      },
+      {
+      "topic": "MỘT SỐ QUYỀN DÂN CHỦ CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 13: Quyền và nghĩa vụ công dân trong tham gia quản lí nhà nước và xã hội",
+      "page_number": 97
+      },
+      {
+      "topic": "MỘT SỐ QUYỀN DÂN CHỦ CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 14: Quyền và nghĩa vụ công dân về bầu cử và ứng cử",
+      "page_number": 103
+      },
+      {
+      "topic": "MỘT SỐ QUYỀN DÂN CHỦ CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 15: Quyền và nghĩa vụ công dân về khiếu nại, tố cáo",
+      "page_number": 111
+      },
+      {
+      "topic": "MỘT SỐ QUYỀN DÂN CHỦ CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 16: Quyền và nghĩa vụ công dân về bảo vệ Tổ quốc",
+      "page_number": 120
+      },
+      {
+      "topic": "QUYỀN SỐNG, QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 17: Quyền bất khả xâm phạm về thân thể, được pháp luật bảo hộ về tính mạng, sức khoẻ, danh dự và nhân phẩm",
+      "page_number": 127
+      },
+      {
+      "topic": "QUYỀN SỐNG, QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 18: Quyền bất khả xâm phạm về chỗ ở",
+      "page_number": 135
+      },
+      {
+      "topic": "QUYỀN SỐNG, QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 19: Quyền được bảo đảm an toàn và bí mật thư tín, điện thoại, điện tín",
+      "page_number": 141
+      },
+      {
+      "topic": "QUYỀN SỐNG, QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 20: Quyền và nghĩa vụ công dân về tự do ngôn luận, báo chí và tiếp cận thông tin",
+      "page_number": 147
+      },
+      {
+      "topic": "QUYỀN SỐNG, QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+      "lesson": "Bài 21: Quyền và nghĩa vụ công dân về tự do tín ngưỡng và tôn giáo",
+      "page_number": 155
+      }
+    ]
+  },
+  "SHS Giao duc kinh te va phap luat 10 CTST (Ruot ITB 3.3.25).pdf": {
+    "file": "SHS Giao duc kinh te va phap luat 10 CTST (Ruot ITB 3.3.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "CHỦ ĐỀ 1: NỀN KINH TẾ VÀ CÁC CHỦ THỂ CỦA NỀN KINH TẾ",
+        "lesson": "Bài 1: Nền kinh tế và các hoạt động của nền kinh tế",
+        "page_number": 12
+      },
+      {
+        "topic": "CHỦ ĐỀ 1: NỀN KINH TẾ VÀ CÁC CHỦ THỂ CỦA NỀN KINH TẾ",
+        "lesson": "Bài 2: Các chủ thể của nền kinh tế",
+        "page_number": 18
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: THỊ TRƯỜNG VÀ CƠ CHẾ THỊ TRƯỜNG",
+        "lesson": "Bài 3: Thị trường và chức năng của thị trường",
+        "page_number": 18
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: THỊ TRƯỜNG VÀ CƠ CHẾ THỊ TRƯỜNG",
+        "lesson": "Bài 4: Cơ chế thị trường",
+        "page_number": 23
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: THỊ TRƯỜNG VÀ CƠ CHẾ THỊ TRƯỜNG",
+        "lesson": "Bài 5: Giá cả thị trường và chức năng của giá cả thị trường",
+        "page_number": 27
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: NGÂN SÁCH NHÀ NƯỚC VÀ THUẾ",
+        "lesson": "Bài 6: Ngân sách nhà nước và thực hiện pháp luật về ngân sách",
+        "page_number": 31
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: NGÂN SÁCH NHÀ NƯỚC VÀ THUẾ",
+        "lesson": "Bài 7: Thuế và thực hiện pháp luật về thuế",
+        "page_number": 37
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: SẢN XUẤT KINH DOANH VÀ CÁC MÔ HÌNH SẢN XUẤT KINH DOANH",
+        "lesson": "Bài 8: Sản xuất kinh doanh và các mô hình sản xuất kinh doanh",
+        "page_number": 44
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÍN DỤNG VÀ CÁCH SỬ DỤNG CÁC DỊCH VỤ TÍN DỤNG",
+        "lesson": "Bài 9: Tín dụng và vai trò của tín dụng",
+        "page_number": 51
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÍN DỤNG VÀ CÁCH SỬ DỤNG CÁC DỊCH VỤ TÍN DỤNG",
+        "lesson": "Bài 10: Cách sử dụng các dịch vụ tín dụng",
+        "page_number": 56
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: LẬP KẾ HOẠCH TÀI CHÍNH CÁ NHÂN",
+        "lesson": "Bài 11: Lập kế hoạch tài chính cá nhân",
+        "page_number": 63
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 12: Đặc điểm, cấu trúc và nguyên tắc hoạt động của hệ thống chính trị nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+        "page_number": 71
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 13: Đặc điểm, nguyên tắc tổ chức và hoạt động của bộ máy Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+        "page_number": 78
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 14: Quốc hội, Chủ tịch nước, Chính phủ nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+        "page_number": 88
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 15: Toàn nhân dân và Viện kiểm sát nhân dân",
+        "page_number": 101
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 16: Chính quyền địa phương",
+        "page_number": 109
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: PHÁP LUẬT NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 17: Pháp luật và đời sống",
+        "page_number": 116
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: PHÁP LUẬT NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 18: Hệ thống pháp luật và văn bản pháp luật Việt Nam",
+        "page_number": 122
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: PHÁP LUẬT NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 19: Thực hiện pháp luật",
+        "page_number": 129
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: HIỆN PHÁP NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 20: Khái niệm, đặc điểm và vị trí của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam",
+        "page_number": 134
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: HIỆN PHÁP NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 21: Nội dung cơ bản của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013 về chính trị",
+        "page_number": 139
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: HIỆN PHÁP NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 22: Nội dung cơ bản của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013 về quyền con người, quyền và nghĩa vụ cơ bản của công dân",
+        "page_number": 145
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: HIỆN PHÁP NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 23: Nội dung cơ bản của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013 về kinh tế, văn hoá, giáo dục, khoa học, công nghệ và môi trường",
+        "page_number": 152
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: HIỆN PHÁP NƯỚC CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 24: Nội dung cơ bản của Hiến pháp nước Cộng hòa xã hội chủ nghĩa Việt Nam năm 2013 về bộ máy nhà nước",
+        "page_number": 160
+      }
+    ]
+  }
+}

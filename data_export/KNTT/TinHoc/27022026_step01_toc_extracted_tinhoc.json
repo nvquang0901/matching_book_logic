@@ -1,0 +1,1379 @@
+{
+  "SHS _Tin hoc 6_ruot_KNTT (TB2025) (13.3.2025).pdf": {
+    "file": "SHS _Tin hoc 6_ruot_KNTT (TB2025) (13.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. Máy tính và cộng đồng",
+        "lesson": "Bài 1: Thông tin và dữ liệu",
+        "page_number": 5
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và cộng đồng",
+        "lesson": "Bài 2: Xử lí thông tin",
+        "page_number": 8
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và cộng đồng",
+        "lesson": "Bài 3: Thông tin trong máy tính",
+        "page_number": 12
+      },
+      {
+        "topic": "Chủ đề 2. Mạng máy tính và Internet",
+        "lesson": "Bài 4: Mạng máy tính",
+        "page_number": 16
+      },
+      {
+        "topic": "Chủ đề 2. Mạng máy tính và Internet",
+        "lesson": "Bài 5: Internet",
+        "page_number": 20
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 6: Mạng thông tin toàn cầu",
+        "page_number": 23
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 7: Tìm kiếm thông tin trên Internet",
+        "page_number": 28
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 8: Thư điện tử",
+        "page_number": 32
+      },
+      {
+        "topic": "Chủ đề 4. Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson": "Bài 9: An toàn thông tin trên Internet",
+        "page_number": 37
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 10: Sơ đồ tư duy",
+        "page_number": 42
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 11: Định dạng văn bản",
+        "page_number": 48
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 12: Trình bày thông tin ở dạng bảng",
+        "page_number": 53
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 13: Thực hành: Tìm kiếm và thay thế",
+        "page_number": 58
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 14: Thực hành tổng hợp: Hoàn thiện sổ lưu niệm",
+        "page_number": 61
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 15: Thuật toán",
+        "page_number": 63
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 16: Các cấu trúc điều khiển",
+        "page_number": 67
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 17: Chương trình máy tính",
+        "page_number": 71
+      }
+    ]
+  },
+  "SHS Tin hoc 10_ruot (TB2025)- KNTT (16.3.2025).pdf": {
+    "file": "SHS Tin hoc 10_ruot (TB2025)- KNTT (16.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 1: Thông tin và xử lí thông tin",
+        "page_number": 6
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 2: Vai trò của thiết bị thông minh và tin học đối với xã hội",
+        "page_number": 11
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 3: Một số kiểu dữ liệu và dữ liệu văn bản",
+        "page_number": 16
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 4: Hệ nhị phân và dữ liệu số nguyên",
+        "page_number": 20
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 5: Dữ liệu logic",
+        "page_number": 24
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 6: Dữ liệu âm thanh và hình ảnh",
+        "page_number": 28
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 7: Thực hành sử dụng thiết bị số thông dụng",
+        "page_number": 33
+      },
+      {
+        "topic": "Chủ đề 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 8: Mạng máy tính trong cuộc sống hiện đại",
+        "page_number": 38
+      },
+      {
+        "topic": "Chủ đề 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 9: An toàn trên không gian mạng",
+        "page_number": 44
+      },
+      {
+        "topic": "Chủ đề 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 10: Thực hành khai thác tài nguyên trên Internet",
+        "page_number": 50
+      },
+      {
+        "topic": "Chủ đề 3. ĐẠO ĐỨC, PHÁP LUẬT VÀ VĂN HOÁ TRONG MÔI TRƯỜNG SỐ",
+        "lesson": "Bài 11: Ứng xử trên môi trường số. Nghĩa vụ tôn trọng bản quyền",
+        "page_number": 55
+      },
+      {
+        "topic": "Chủ đề 4. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 12: Phần mềm thiết kế đồ hoạ",
+        "page_number": 63
+      },
+      {
+        "topic": "Chủ đề 4. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 13: Bổ sung các đối tượng đồ hoạ",
+        "page_number": 69
+      },
+      {
+        "topic": "Chủ đề 4. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 14: Làm việc với đối tượng đường và văn bản",
+        "page_number": 75
+      },
+      {
+        "topic": "Chủ đề 4. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 15: Hoàn thiện hình ảnh đồ hoạ",
+        "page_number": 82
+      }
+    ]
+  },
+  "SHS Tin hoc 3 ruot (TB2025)_KNTT (6.3.2025).pdf": {
+    "file": "SHS Tin hoc 3 ruot (TB2025)_KNTT (6.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. Máy tính và em",
+        "lesson": "Bài 1: Thông tin và quyết định",
+        "page_number": 5
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và em",
+        "lesson": "Bài 2: Xử lí thông tin",
+        "page_number": 9
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và em",
+        "lesson": "Bài 3: Máy tính và em",
+        "page_number": 13
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và em",
+        "lesson": "Bài 4: Làm việc với máy tính",
+        "page_number": 18
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và em",
+        "lesson": "Bài 5: Sử dụng bàn phím",
+        "page_number": 25
+      },
+      {
+        "topic": "Chủ đề 2. Mạng máy tính và Internet",
+        "lesson": "Bài 6: Khám phá thông tin trên Internet",
+        "page_number": 30
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 7: Sắp xếp để dễ tìm",
+        "page_number": 34
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 8: Sơ đồ hình cây. Tổ chức thông tin trong máy tính",
+        "page_number": 38
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 9: Thực hành với tệp và thư mục trong máy tính",
+        "page_number": 42
+      },
+      {
+        "topic": "Chủ đề 4. Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson": "Bài 10: Bảo vệ thông tin khi dùng máy tính",
+        "page_number": 46
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 11: Bài trình chiếu của em",
+        "page_number": 50
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 12: Tìm hiểu về thế giới tự nhiên",
+        "page_number": 55
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 13: Luyện tập sử dụng chuột",
+        "page_number": 59
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 14: Em thực hiện công việc như thế nào?",
+        "page_number": 63
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 15: Công việc được thực hiện theo điều kiện",
+        "page_number": 67
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 16: Công việc của em và sự trợ giúp của máy tính",
+        "page_number": 71
+      }
+    ]
+  },
+  "SHS Tin hoc 4-6.3.25.pdf": {
+    "file": "SHS Tin hoc 4-6.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. Máy tính và em",
+        "lesson": "Bài 1: Phần cứng và phần mềm máy tính",
+        "page_number": 5
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và em",
+        "lesson": "Bài 2: Gõ bàn phím đúng cách",
+        "page_number": 10
+      },
+      {
+        "topic": "Chủ đề 2. Mạng máy tính và Internet",
+        "lesson": "Bài 3: Thông tin trên trang web",
+        "page_number": 14
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 4: Tìm kiếm thông tin trên Internet",
+        "page_number": 18
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 5: Thao tác với tệp và thư mục",
+        "page_number": 22
+      },
+      {
+        "topic": "Chủ đề 4. Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson": "Bài 6: Sử dụng phần mềm khi được phép",
+        "page_number": 27
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 7: Tạo bài trình chiếu",
+        "page_number": 30
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 8: Định dạng văn bản trên trang chiếu",
+        "page_number": 34
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 9: Hiệu ứng chuyển trang",
+        "page_number": 39
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 10: Phần mềm soạn thảo văn bản",
+        "page_number": 43
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 11: Chỉnh sửa văn bản",
+        "page_number": 47
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 12A: Thực hành sử dụng công cụ đa phương tiện",
+        "page_number": 52
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 12B: Phần mềm luyện gõ bàn phím",
+        "page_number": 55
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 13: Chơi với máy tính",
+        "page_number": 59
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 14: Khám phá môi trường lập trình trực quan",
+        "page_number": 63
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 15: Tạo chương trình máy tính để diễn tả ý tưởng",
+        "page_number": 68
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 16: Chương trình của em",
+        "page_number": 72
+      }
+    ]
+  },
+  "SHS Tin hoc 5_xinhe-6.3.25.pdf": {
+    "file": "SHS Tin hoc 5_xinhe-6.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. Máy tính và em",
+        "lesson": "Bài 1: Em có thể làm gì với máy tính?",
+        "page_number": 5
+      },
+      {
+        "topic": "Chủ đề 2. Mạng máy tính và Internet",
+        "lesson": "Bài 2: Tìm kiếm thông tin trên website",
+        "page_number": 8
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 3: Tìm kiếm thông tin trong giải quyết vấn đề",
+        "page_number": 14
+      },
+      {
+        "topic": "Chủ đề 3. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 4: Cây thư mục",
+        "page_number": 19
+      },
+      {
+        "topic": "Chủ đề 4. Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson": "Bài 5: Bản quyền nội dung thông tin",
+        "page_number": 24
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 6: Định dạng kí tự và bố trí hình ảnh trong văn bản",
+        "page_number": 29
+      },
+      {
+        "topic": "Chủ đề 5. Ứng dụng tin học",
+        "lesson": "Bài 7: Thực hành soạn thảo văn bản",
+        "page_number": 34
+      },
+      {
+        "topic": "A. Sử dụng phần mềm đồ hoạ tạo sản phẩm số đơn giản",
+        "lesson": "Bài 8A: Làm quen với phần mềm đồ hoạ",
+        "page_number": 37
+      },
+      {
+        "topic": "A. Sử dụng phần mềm đồ hoạ tạo sản phẩm số",
+        "lesson": "Bài 9A: Sử dụng phần mềm đồ hoạ tạo sản phẩm số",
+        "page_number": 43
+      },
+      {
+        "topic": "B. Sử dụng công cụ đa phương tiện hỗ trợ tạo sản phẩm đơn giản",
+        "lesson": "Bài 8B: Làm sản phẩm thủ công theo video hướng dẫn",
+        "page_number": 46
+      },
+      {
+        "topic": "B. Sử dụng công cụ đa phương tiện hỗ trợ tạo sản phẩm đơn giản",
+        "lesson": "Bài 9B: Thực hành tạo đồ dùng gia đình theo video hướng dẫn",
+        "page_number": 49
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 10: Cấu trúc tuần tự",
+        "page_number": 52
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 11: Cấu trúc lặp",
+        "page_number": 56
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 12: Thực hành sử dụng lệnh lặp",
+        "page_number": 59
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 13: Cấu trúc rẽ nhánh",
+        "page_number": 62
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 14: Sử dụng biến trong chương trình",
+        "page_number": 67
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 15: Sử dụng biểu thức trong chương trình",
+        "page_number": 73
+      },
+      {
+        "topic": "Chủ đề 6. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 16: Từ kịch bản đến chương trình",
+        "page_number": 78
+      }
+    ]
+  },
+  "SHS Tin hoc 7 ruot (TB2025)_KNTT (14.3.2025).pdf": {
+    "file": "SHS Tin hoc 7 ruot (TB2025)_KNTT (14.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. Máy tính và cộng đồng",
+        "lesson": "Bài 1: Thiết bị vào – ra",
+        "page_number": 5
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và cộng đồng",
+        "lesson": "Bài 2: Phần mềm máy tính",
+        "page_number": 10
+      },
+      {
+        "topic": "Chủ đề 1. Máy tính và cộng đồng",
+        "lesson": "Bài 3: Quản lí dữ liệu trong máy tính",
+        "page_number": 13
+      },
+      {
+        "topic": "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 4: Mạng xã hội và một số kênh trao đổi thông tin trên Internet",
+        "page_number": 18
+      },
+      {
+        "topic": "Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson": "Bài 5: Ứng xử trên mạng",
+        "page_number": 23
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 6: Làm quen với phần mềm bảng tính",
+        "page_number": 28
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 7: Tính toán tự động trên bảng tính",
+        "page_number": 34
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 8: Công cụ hỗ trợ tính toán",
+        "page_number": 39
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 9: Trình bày bảng tính",
+        "page_number": 45
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 10: Hoàn thiện bảng tính",
+        "page_number": 51
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 11: Tạo bài trình chiếu",
+        "page_number": 55
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 12: Định dạng đối tượng trên trang chiếu",
+        "page_number": 61
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 13: Thực hành tổng hợp: Hoàn thiện bài trình chiếu",
+        "page_number": 68
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 14: Thuật toán tìm kiếm tuần tự",
+        "page_number": 71
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 15: Thuật toán tìm kiếm nhị phân",
+        "page_number": 74
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 16: Thuật toán sắp xếp",
+        "page_number": 78
+      }
+    ]
+  },
+  "SHS Tin hoc 8-xinhe-6.3.25.pdf": {
+    "file": "SHS Tin hoc 8-xinhe-6.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. Máy tính và cộng đồng",
+        "lesson": "Bài 1: Lược sử công cụ tính toán",
+        "page_number": 5
+      },
+      {
+        "topic": "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 2: Thông tin trong môi trường số",
+        "page_number": 10
+      },
+      {
+        "topic": "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 3: Thực hành: Khai thác thông tin số",
+        "page_number": 14
+      },
+      {
+        "topic": "Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson": "Bài 4: Đạo đức và văn hoá trong sử dụng công nghệ kĩ thuật số",
+        "page_number": 18
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 5: Sử dụng bảng tính giải quyết bài toán thực tế",
+        "page_number": 21
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 6: Sắp xếp và lọc dữ liệu",
+        "page_number": 27
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 7: Trình bày dữ liệu bằng biểu đồ",
+        "page_number": 32
+      },
+      {
+        "topic": "a. Soạn thảo văn bản và trình chiếu nâng cao",
+        "lesson": "Bài 8a: Làm việc với danh sách dạng liệt kê và hình ảnh trong văn bản",
+        "page_number": 36
+      },
+      {
+        "topic": "a. Soạn thảo văn bản và trình chiếu nâng cao",
+        "lesson": "Bài 9a: Tạo đầu trang, chân trang cho văn bản",
+        "page_number": 42
+      },
+      {
+        "topic": "a. Soạn thảo văn bản và trình chiếu nâng cao",
+        "lesson": "Bài 10a: Định dạng nâng cao cho trang chiếu",
+        "page_number": 46
+      },
+      {
+        "topic": "a. Soạn thảo văn bản và trình chiếu nâng cao",
+        "lesson": "Bài 11a: Sử dụng bản mẫu tạo bài trình chiếu",
+        "page_number": 51
+      },
+      {
+        "topic": "b. Làm quen với phần mềm chỉnh sửa ảnh",
+        "lesson": "Bài 8b: Phần mềm chỉnh sửa ảnh",
+        "page_number": 56
+      },
+      {
+        "topic": "b. Làm quen với phần mềm chỉnh sửa ảnh",
+        "lesson": "Bài 9b: Thay đổi khung hình, kích thước ảnh",
+        "page_number": 62
+      },
+      {
+        "topic": "b. Làm quen với phần mềm chỉnh sửa ảnh",
+        "lesson": "Bài 10b: Thêm văn bản, tạo hiệu ứng cho ảnh",
+        "page_number": 66
+      },
+      {
+        "topic": "b. Làm quen với phần mềm chỉnh sửa ảnh",
+        "lesson": "Bài 11b: Thực hành tổng hợp",
+        "page_number": 70
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 12: Từ thuật toán đến chương trình",
+        "page_number": 73
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 13: Biểu diễn dữ liệu",
+        "page_number": 76
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 14: Cấu trúc điều khiển",
+        "page_number": 80
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 15: Gỡ lỗi",
+        "page_number": 86
+      },
+      {
+        "topic": "Chủ đề 6. Hướng nghiệp với Tin học",
+        "lesson": "Bài 16: Tin học với nghề nghiệp",
+        "page_number": 91
+      }
+    ]
+  },
+  "SHS Tin hoc 9-xinhe-7.3.25.pdf": {
+    "file": "SHS Tin hoc 9-xinhe-7.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. Máy tính và cộng đồng",
+        "lesson": "Bài 1: Thế giới kĩ thuật số",
+        "page_number": 5
+      },
+      {
+        "topic": "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 2: Thông tin trong giải quyết vấn đề",
+        "page_number": 9
+      },
+      {
+        "topic": "Chủ đề 2. Tổ chức lưu trữ, tìm kiếm và trao đổi thông tin",
+        "lesson": "Bài 3: Thực hành: Đánh giá chất lượng thông tin",
+        "page_number": 12
+      },
+      {
+        "topic": "Chủ đề 3. Đạo đức, pháp luật và văn hoá trong môi trường số",
+        "lesson": "Bài 4: Một số vấn đề pháp lí về sử dụng dịch vụ Internet",
+        "page_number": 15
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 5: Tìm hiểu phần mềm mô phỏng",
+        "page_number": 20
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 6: Thực hành: Khai thác phần mềm mô phỏng",
+        "page_number": 23
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 7: Trình bày thông tin trong trao đổi và hợp tác",
+        "page_number": 27
+      },
+      {
+        "topic": "Chủ đề 4. Ứng dụng tin học",
+        "lesson": "Bài 8: Thực hành: Sử dụng công cụ trực quan trình bày thông tin trong trao đổi và hợp tác",
+        "page_number": 30
+      },
+      {
+        "topic": "a. Sử dụng bảng tính điện tử nâng cao",
+        "lesson": "Bài 9a. Sử dụng công cụ xác thực dữ liệu",
+        "page_number": 34
+      },
+      {
+        "topic": "a. Sử dụng bảng tính điện tử nâng cao",
+        "lesson": "Bài 10a. Sử dụng hàm COUNTIF",
+        "page_number": 41
+      },
+      {
+        "topic": "a. Sử dụng bảng tính điện tử nâng cao",
+        "lesson": "Bài 11a. Sử dụng hàm SUMIF",
+        "page_number": 45
+      },
+      {
+        "topic": "a. Sử dụng bảng tính điện tử nâng cao",
+        "lesson": "Bài 12a. Sử dụng hàm IF",
+        "page_number": 48
+      },
+      {
+        "topic": "a. Sử dụng bảng tính điện tử nâng cao",
+        "lesson": "Bài 13a. Hoàn thiện bảng tính quản lí tài chính gia đình",
+        "page_number": 52
+      },
+      {
+        "topic": "b. Làm quen với phần mềm làm video",
+        "lesson": "Bài 9b. Các chức năng chính của phần mềm làm video",
+        "page_number": 55
+      },
+      {
+        "topic": "b. Làm quen với phần mềm làm video",
+        "lesson": "Bài 10b. Chuẩn bị dữ liệu và dựng video",
+        "page_number": 60
+      },
+      {
+        "topic": "b. Làm quen với phần mềm làm video",
+        "lesson": "Bài 11b. Thực hành: Dựng video theo kịch bản",
+        "page_number": 65
+      },
+      {
+        "topic": "b. Làm quen với phần mềm làm video",
+        "lesson": "Bài 12b. Hoàn thành việc dựng video",
+        "page_number": 69
+      },
+      {
+        "topic": "b. Làm quen với phần mềm làm video",
+        "lesson": "Bài 13b. Biên tập và xuất video",
+        "page_number": 73
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 14: Giải quyết vấn đề",
+        "page_number": 76
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 15: Bài toán tin học",
+        "page_number": 79
+      },
+      {
+        "topic": "Chủ đề 5. Giải quyết vấn đề với sự trợ giúp của máy tính",
+        "lesson": "Bài 16: Thực hành: Lập chương trình máy tính",
+        "page_number": 83
+      },
+      {
+        "topic": "Chủ đề 6. Hướng nghiệp với tin học",
+        "lesson": "Bài 17: Tin học và thế giới nghề nghiệp",
+        "page_number": 87
+      }
+    ]
+  },
+  "Tin hoc 11-KHMT-xinhe-10.3.25.pdf": {
+    "file": "Tin hoc 11-KHMT-xinhe-10.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 1: Hệ điều hành",
+        "page_number": 5
+      },
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 2: Thực hành sử dụng hệ điều hành",
+        "page_number": 10
+      },
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 3: Phần mềm nguồn mở và phần mềm chạy trên Internet",
+        "page_number": 15
+      },
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 4: Bên trong máy tính",
+        "page_number": 21
+      },
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 5: Kết nối máy tính với các thiết bị số",
+        "page_number": 27
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. TỔ CHỨC LƯU TRỮ, TÌM KIẾM VÀ TRAO ĐỔI THÔNG TIN",
+        "lesson": "Bài 6: Lưu trữ và chia sẻ tệp tin trên Internet",
+        "page_number": 32
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. TỔ CHỨC LƯU TRỮ, TÌM KIẾM VÀ TRAO ĐỔI THÔNG TIN",
+        "lesson": "Bài 7: Thực hành tìm kiếm thông tin trên Internet",
+        "page_number": 36
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. TỔ CHỨC LƯU TRỮ, TÌM KIẾM VÀ TRAO ĐỔI THÔNG TIN",
+        "lesson": "Bài 8: Thực hành nâng cao sử dụng thư điện tử và mạng xã hội",
+        "page_number": 39
+      },
+      {
+        "topic": "CHỦ ĐỀ 3. ĐẠO ĐỨC, PHÁP LUẬT VÀ VĂN HOÁ TRONG MÔI TRƯỜNG SỐ",
+        "lesson": "Bài 9: Giao tiếp an toàn trên Internet",
+        "page_number": 43
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 10: Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí",
+        "page_number": 49
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 11: Cơ sở dữ liệu",
+        "page_number": 53
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 12: Hệ quản trị cơ sở dữ liệu và hệ cơ sở dữ liệu",
+        "page_number": 58
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 13: Cơ sở dữ liệu quan hệ",
+        "page_number": 64
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 14: SQL - ngôn ngữ truy vấn có cấu trúc",
+        "page_number": 69
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 15: Bảo mật và an toàn hệ cơ sở dữ liệu",
+        "page_number": 73
+      },
+      {
+        "topic": "CHỦ ĐỀ 5. HƯỚNG NGHIỆP VỚI TIN HỌC",
+        "lesson": "Bài 16: Công việc quản trị cơ sở dữ liệu",
+        "page_number": 77
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 17: Dữ liệu mảng một chiều và hai chiều",
+        "page_number": 81
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 18: Thực hành dữ liệu mảng một chiều và hai chiều",
+        "page_number": 86
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 19: Bài toán tìm kiếm",
+        "page_number": 89
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 20: Thực hành bài toán tìm kiếm",
+        "page_number": 94
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 21: Các thuật toán sắp xếp đơn giản",
+        "page_number": 99
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 22: Thực hành bài toán sắp xếp",
+        "page_number": 104
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 23: Kiểm thử và đánh giá chương trình",
+        "page_number": 106
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 24: Đánh giá độ phức tạp thời gian thuật toán",
+        "page_number": 111
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 25: Thực hành xác định độ phức tạp thời gian thuật toán",
+        "page_number": 115
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 26: Phương pháp làm mịn dần trong thiết kế chương trình",
+        "page_number": 118
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 27: Thực hành thiết kế chương trình theo phương pháp làm mịn dần",
+        "page_number": 123
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 28: Thiết kế chương trình theo mô đun",
+        "page_number": 127
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 29: Thực hành thiết kế chương trình theo mô đun",
+        "page_number": 132
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 30: Thiết lập thư viện cho chương trình",
+        "page_number": 137
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. KĨ THUẬT LẬP TRÌNH",
+        "lesson": "Bài 31: Thực hành thiết lập thư viện chương trình",
+        "page_number": 143
+      }
+    ]
+  },
+  "Tin hoc 11-THUD-xinhe-10.3.25.pdf": {
+    "file": "Tin hoc 11-THUD-xinhe-10.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 1: Hệ điều hành",
+        "page_number": 5
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 2: Thực hành sử dụng hệ điều hành",
+        "page_number": 10
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 3: Phần mềm nguồn mở và phần mềm chạy trên Internet",
+        "page_number": 15
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 4: Bên trong máy tính",
+        "page_number": 21
+      },
+      {
+        "topic": "Chủ đề 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 5: Kết nối máy tính với các thiết bị số",
+        "page_number": 27
+      },
+      {
+        "topic": "Chủ đề 2. TỔ CHỨC LƯU TRỮ, TÌM KIẾM VÀ TRAO ĐỔI THÔNG TIN",
+        "lesson": "Bài 6: Lưu trữ và chia sẻ tệp tin trên Internet",
+        "page_number": 32
+      },
+      {
+        "topic": "Chủ đề 2. TỔ CHỨC LƯU TRỮ, TÌM KIẾM VÀ TRAO ĐỔI THÔNG TIN",
+        "lesson": "Bài 7: Thực hành tìm kiếm thông tin trên Internet",
+        "page_number": 36
+      },
+      {
+        "topic": "Chủ đề 2. TỔ CHỨC LƯU TRỮ, TÌM KIẾM VÀ TRAO ĐỔI THÔNG TIN",
+        "lesson": "Bài 8: Thực hành nâng cao sử dụng thư điện tử và mạng xã hội",
+        "page_number": 39
+      },
+      {
+        "topic": "Chủ đề 3. ĐẠO ĐỨC, PHÁP LUẬT VÀ VĂN HOÁ TRONG MÔI TRƯỜNG SỐ",
+        "lesson": "Bài 9: Giao tiếp an toàn trên Internet",
+        "page_number": 43
+      },
+      {
+        "topic": "Chủ đề 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 10: Lưu trữ dữ liệu và khai thác thông tin phục vụ quản lí",
+        "page_number": 49
+      },
+      {
+        "topic": "Chủ đề 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 11: Cơ sở dữ liệu",
+        "page_number": 53
+      },
+      {
+        "topic": "Chủ đề 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 12: Hệ quản trị cơ sở dữ liệu và hệ cơ sở dữ liệu",
+        "page_number": 58
+      },
+      {
+        "topic": "Chủ đề 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 13: Cơ sở dữ liệu quan hệ",
+        "page_number": 64
+      },
+      {
+        "topic": "Chủ đề 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 14: SQL – Ngôn ngữ truy vấn có cấu trúc",
+        "page_number": 69
+      },
+      {
+        "topic": "Chủ đề 4. GIỚI THIỆU CÁC HỆ CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 15: Bảo mật và an toàn hệ cơ sở dữ liệu",
+        "page_number": 73
+      },
+      {
+        "topic": "Chủ đề 5. HƯỚNG NGHIỆP VỚI TIN HỌC",
+        "lesson": "Bài 16: Công việc quản trị cơ sở dữ liệu",
+        "page_number": 77
+      },
+      {
+        "topic": "Chủ đề 6. THỰC HÀNH TẠO VÀ KHAI THÁC CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 17: Quản trị cơ sở dữ liệu trên máy tính",
+        "page_number": 81
+      },
+      {
+        "topic": "Chủ đề 6. THỰC HÀNH TẠO VÀ KHAI THÁC CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 18: Thực hành xác định cấu trúc bảng và các trường khoá",
+        "page_number": 86
+      },
+      {
+        "topic": "Chủ đề 6. THỰC HÀNH TẠO VÀ KHAI THÁC CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 19: Thực hành tạo lập cơ sở dữ liệu và các bảng",
+        "page_number": 91
+      },
+      {
+        "topic": "Chủ đề 6. THỰC HÀNH TẠO VÀ KHAI THÁC CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 20: Thực hành tạo lập các bảng có khoá ngoài",
+        "page_number": 95
+      },
+      {
+        "topic": "Chủ đề 6. THỰC HÀNH TẠO VÀ KHAI THÁC CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 21: Thực hành cập nhật và truy xuất dữ liệu các bảng",
+        "page_number": 100
+      },
+      {
+        "topic": "Chủ đề 6. THỰC HÀNH TẠO VÀ KHAI THÁC CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 22: Thực hành cập nhật bảng dữ liệu có tham chiếu",
+        "page_number": 105
+      },
+      {
+        "topic": "Chủ đề 6. THỰC HÀNH TẠO VÀ KHAI THÁC CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 23: Thực hành truy xuất dữ liệu qua liên kết các bảng",
+        "page_number": 109
+      },
+      {
+        "topic": "Chủ đề 6. THỰC HÀNH TẠO VÀ KHAI THÁC CƠ SỞ DỮ LIỆU",
+        "lesson": "Bài 24: Thực hành sao lưu dữ liệu",
+        "page_number": 113
+      },
+      {
+        "topic": "Chủ đề 7. PHẦN MỀM CHỈNH SỬA ẢNH VÀ LÀM VIDEO",
+        "lesson": "Bài 25: Phần mềm chỉnh sửa ảnh",
+        "page_number": 116
+      },
+      {
+        "topic": "Chủ đề 7. PHẦN MỀM CHỈNH SỬA ẢNH VÀ LÀM VIDEO",
+        "lesson": "Bài 26: Công cụ tinh chỉnh màu sắc và công cụ chọn",
+        "page_number": 122
+      },
+      {
+        "topic": "Chủ đề 7. PHẦN MỀM CHỈNH SỬA ẢNH VÀ LÀM VIDEO",
+        "lesson": "Bài 27: Công cụ vẽ và một số ứng dụng",
+        "page_number": 128
+      },
+      {
+        "topic": "Chủ đề 7. PHẦN MỀM CHỈNH SỬA ẢNH VÀ LÀM VIDEO",
+        "lesson": "Bài 28: Tạo ảnh động",
+        "page_number": 133
+      },
+      {
+        "topic": "Chủ đề 7. PHẦN MỀM CHỈNH SỬA ẢNH VÀ LÀM VIDEO",
+        "lesson": "Bài 29: Khám phá phần mềm làm phim",
+        "page_number": 137
+      },
+      {
+        "topic": "Chủ đề 7. PHẦN MỀM CHỈNH SỬA ẢNH VÀ LÀM VIDEO",
+        "lesson": "Bài 30: Biên tập phim",
+        "page_number": 143
+      },
+      {
+        "topic": "Chủ đề 7. PHẦN MỀM CHỈNH SỬA ẢNH VÀ LÀM VIDEO",
+        "lesson": "Bài 31: Thực hành tạo phim hoạt hình",
+        "page_number": 148
+      }
+    ]
+  },
+  "Tin hoc 12-KHMT-xinhe-10.3.25.pdf": {
+    "file": "Tin hoc 12-KHMT-xinhe-10.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 1: Làm quen với Trí tuệ nhân tạo",
+        "page_number": 5
+      },
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 2: Trí tuệ nhân tạo trong khoa học và đời sống",
+        "page_number": 9
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 3: Một số thiết bị mạng thông dụng",
+        "page_number": 14
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 4: Giao thức mạng",
+        "page_number": 21
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 5: Thực hành chia sẻ tài nguyên trên mạng",
+        "page_number": 26
+      },
+      {
+        "topic": "CHỦ ĐỀ 3. ĐẠO ĐỨC, PHÁP LUẬT VÀ VĂN HOÁ TRONG MÔI TRƯỜNG SỐ",
+        "lesson": "Bài 6: Giao tiếp và ứng xử trong không gian mạng",
+        "page_number": 34
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 7: HTML và cấu trúc trang web",
+        "page_number": 39
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 8: Định dạng văn bản",
+        "page_number": 46
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 9: Tạo danh sách, bảng",
+        "page_number": 52
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 10: Tạo liên kết",
+        "page_number": 57
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 11: Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web",
+        "page_number": 62
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 12: Tạo biểu mẫu",
+        "page_number": 67
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 13: Khái niệm, vai trò của CSS",
+        "page_number": 71
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 14: Định dạng văn bản bằng CSS",
+        "page_number": 76
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 15: Tạo màu cho chữ và nền",
+        "page_number": 83
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 16: Định dạng khung",
+        "page_number": 89
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 17: Các mức ưu tiên của bộ chọn",
+        "page_number": 96
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 18: Thực hành tổng hợp thiết kế trang web",
+        "page_number": 102
+      },
+      {
+        "topic": "CHỦ ĐỀ 5. HƯỚNG NGHIỆP VỚI TIN HỌC",
+        "lesson": "Bài 19: Dịch vụ sửa chữa và bảo trì máy tính",
+        "page_number": 106
+      },
+      {
+        "topic": "CHỦ ĐỀ 5. HƯỚNG NGHIỆP VỚI TIN HỌC",
+        "lesson": "Bài 20: Nhóm nghề quản trị trong ngành Công nghệ thông tin",
+        "page_number": 110
+      },
+      {
+        "topic": "CHỦ ĐỀ 5. HƯỚNG NGHIỆP VỚI TIN HỌC",
+        "lesson": "Bài 21: Hội thảo hướng nghiệp",
+        "page_number": 113
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 22: Tìm hiểu thiết bị mạng",
+        "page_number": 118
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 23: Đường truyền mạng và ứng dụng",
+        "page_number": 123
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 24: Sơ bộ về thiết kế mạng",
+        "page_number": 128
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 25: Làm quen với Học máy",
+        "page_number": 134
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 26: Làm quen với Khoa học dữ liệu",
+        "page_number": 140
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 27: Máy tính và Khoa học dữ liệu",
+        "page_number": 145
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 28: Thực hành trải nghiệm trích rút thông tin và tri thức",
+        "page_number": 149
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 29: Mô phỏng trong giải quyết vấn đề",
+        "page_number": 155
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 30: Ứng dụng mô phỏng trong giáo dục",
+        "page_number": 159
+      }
+    ]
+  },
+  "Tin hoc 12-THUD-xinhe-10.3.25.pdf": {
+    "file": "Tin hoc 12-THUD-xinhe-10.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 1: Làm quen với Trí tuệ nhân tạo",
+        "page_number": 5
+      },
+      {
+        "topic": "CHỦ ĐỀ 1. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 2: Trí tuệ nhân tạo trong khoa học và đời sống",
+        "page_number": 9
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 3: Một số thiết bị mạng thông dụng",
+        "page_number": 14
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 4: Giao thức mạng",
+        "page_number": 21
+      },
+      {
+        "topic": "CHỦ ĐỀ 2. MẠNG MÁY TÍNH VÀ INTERNET",
+        "lesson": "Bài 5: Thực hành chia sẻ tài nguyên trên mạng",
+        "page_number": 26
+      },
+      {
+        "topic": "CHỦ ĐỀ 3. ĐẠO ĐỨC, PHÁP LUẬT VÀ VĂN HOÁ TRONG MÔI TRƯỜNG SỐ",
+        "lesson": "Bài 6: Giao tiếp và ứng xử trong không gian mạng",
+        "page_number": 34
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 7: HTML và cấu trúc trang web",
+        "page_number": 39
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 8: Định dạng văn bản",
+        "page_number": 46
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 9: Tạo danh sách, bảng",
+        "page_number": 52
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 10: Tạo liên kết",
+        "page_number": 57
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 11: Chèn tệp tin đa phương tiện và khung nội tuyến vào trang web",
+        "page_number": 62
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 12: Tạo biểu mẫu",
+        "page_number": 67
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 13: Khái niệm, vai trò của CSS",
+        "page_number": 71
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 14: Định dạng văn bản bằng CSS",
+        "page_number": 76
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 15: Tạo màu cho chữ và nền",
+        "page_number": 83
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 16: Định dạng khung",
+        "page_number": 89
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 17: Các mức ưu tiên của bộ chọn",
+        "page_number": 96
+      },
+      {
+        "topic": "CHỦ ĐỀ 4. GIẢI QUYẾT VẤN ĐỀ VỚI SỰ TRỢ GIÚP CỦA MÁY TÍNH",
+        "lesson": "Bài 18: Thực hành tổng hợp thiết kế trang web",
+        "page_number": 102
+      },
+      {
+        "topic": "CHỦ ĐỀ 5. HƯỚNG NGHIỆP VỚI TIN HỌC",
+        "lesson": "Bài 19: Dịch vụ sửa chữa và bảo trì máy tính",
+        "page_number": 106
+      },
+      {
+        "topic": "CHỦ ĐỀ 5. HƯỚNG NGHIỆP VỚI TIN HỌC",
+        "lesson": "Bài 20: Nhóm nghề quản trị trong ngành Công nghệ thông tin",
+        "page_number": 110
+      },
+      {
+        "topic": "CHỦ ĐỀ 5. HƯỚNG NGHIỆP VỚI TIN HỌC",
+        "lesson": "Bài 21: Hội thảo hướng nghiệp",
+        "page_number": 113
+      },
+      {
+        "topic": "CHỦ ĐỀ 6. MÁY TÍNH VÀ XÃ HỘI TRI THỨC",
+        "lesson": "Bài 22: Thực hành kết nối các thiết bị số",
+        "page_number": 118
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 23: Chuẩn bị xây dựng trang web",
+        "page_number": 126
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 24: Xây dựng phần đầu trang web",
+        "page_number": 134
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 25: Xây dựng phần thân và chân trang web",
+        "page_number": 139
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 26: Liên kết và thanh điều hướng",
+        "page_number": 144
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 27: Biểu mẫu trên trang web",
+        "page_number": 147
+      },
+      {
+        "topic": "CHỦ ĐỀ 7. ỨNG DỤNG TIN HỌC",
+        "lesson": "Bài 28: Thực hành tổng hợp",
+        "page_number": 151
+      }
+    ]
+  }
+}

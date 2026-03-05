@@ -1,0 +1,984 @@
+{
+  "Dao Duc 5-xinhe-6.3.25.pdf": {
+    "file": "Dao Duc 5-xinhe-6.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "BIẾT ƠN NHỮNG NGƯỜI CÓ CÔNG VỚI QUÊ HƯƠNG, ĐẤT NƯỚC",
+        "lesson": "Bài 1: Biết ơn những người có công với quê hương, đất nước",
+        "page_number": 5
+      },
+      {
+        "topic": "TÔN TRỌNG SỰ KHÁC BIỆT CỦA NGƯỜI KHÁC",
+        "lesson": "Bài 2: Tôn trọng sự khác biệt của người khác",
+        "page_number": 13
+      },
+      {
+        "topic": "VƯỢT QUA KHÓ KHĂN",
+        "lesson": "Bài 3: Vượt qua khó khăn",
+        "page_number": 19
+      },
+      {
+        "topic": "BẢO VỆ CÁI ĐÚNG, CÁI TỐT",
+        "lesson": "Bài 4: Bảo vệ cái đúng, cái tốt",
+        "page_number": 25
+      },
+      {
+        "topic": "BẢO VỆ MÔI TRƯỜNG SỐNG",
+        "lesson": "Bài 5: Bảo vệ môi trường sống",
+        "page_number": 31
+      },
+      {
+        "topic": "LẬP KẾ HOẠCH CÁ NHÂN",
+        "lesson": "Bài 6: Lập kế hoạch cá nhân",
+        "page_number": 40
+      },
+      {
+        "topic": "PHÒNG, TRÁNH XÂM HẠI",
+        "lesson": "Bài 7: Phòng, tránh xâm hại",
+        "page_number": 47
+      },
+      {
+        "topic": "SỬ DỤNG TIỀN HỢP LÍ",
+        "lesson": "Bài 8: Sử dụng tiền hợp lí",
+        "page_number": 57
+      }
+    ]
+  },
+  "GDCD 9-xinhe-10.3.25.pdf": {
+    "file": "GDCD 9-xinhe-10.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "",
+        "lesson": "Bài 1: Sống có lí tưởng",
+        "page_number": 5
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 2: Khoan dung",
+        "page_number": 10
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 3: Tích cực tham gia các hoạt động cộng đồng",
+        "page_number": 14
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 4: Khách quan và công bằng",
+        "page_number": 19
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 5: Bảo vệ hoà bình",
+        "page_number": 24
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 6: Quản lí thời gian hiệu quả",
+        "page_number": 30
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 7: Thích ứng với thay đổi",
+        "page_number": 34
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 8: Tiêu dùng thông minh",
+        "page_number": 38
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 9: Vi phạm pháp luật và trách nhiệm pháp lí",
+        "page_number": 42
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 10: Quyền tự do kinh doanh và nghĩa vụ nộp thuế",
+        "page_number": 49
+      }
+    ]
+  },
+  "GDKTPL 11-xinhe-10.3.25.pdf": {
+    "file": "GDKTPL 11-xinhe-10.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "CHỦ ĐỀ 1: CẠNH TRANH, CUNG – CẦU TRONG NỀN KINH TẾ THỊ TRƯỜNG",
+        "lesson": "Bài 1: Cạnh tranh trong nền kinh tế thị trường",
+        "page_number": 6
+      },
+      {
+        "topic": "CHỦ ĐỀ 1: CẠNH TRANH, CUNG – CẦU TRONG NỀN KINH TẾ THỊ TRƯỜNG",
+        "lesson": "Bài 2: Cung – cầu trong nền kinh tế thị trường",
+        "page_number": 11
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: LẠM PHÁT, THẤT NGHIỆP",
+        "lesson": "Bài 3: Lạm phát",
+        "page_number": 16
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: LẠM PHÁT, THẤT NGHIỆP",
+        "lesson": "Bài 4: Thất nghiệp",
+        "page_number": 22
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: THỊ TRƯỜNG LAO ĐỘNG VÀ VIỆC LÀM",
+        "lesson": "Bài 5: Thị trường lao động và việc làm",
+        "page_number": 29
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: Ý TƯỞNG, CƠ HỘI KINH DOANH VÀ CÁC NĂNG LỰC CẦN THIẾT CỦA NGƯỜI KINH DOANH",
+        "lesson": "Bài 6: Ý tưởng, cơ hội kinh doanh và các năng lực cần thiết của người kinh doanh",
+        "page_number": 36
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: ĐẠO ĐỨC KINH DOANH",
+        "lesson": "Bài 7: Đạo đức kinh doanh",
+        "page_number": 41
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: VĂN HOÁ TIÊU DÙNG",
+        "lesson": "Bài 8: Văn hoá tiêu dùng",
+        "page_number": 45
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: QUYỀN BÌNH ĐẲNG CỦA CÔNG DÂN TRƯỚC PHÁP LUẬT",
+        "lesson": "Bài 9: Quyền bình đẳng của công dân trước pháp luật",
+        "page_number": 54
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: QUYỀN BÌNH ĐẲNG CỦA CÔNG DÂN TRƯỚC PHÁP LUẬT",
+        "lesson": "Bài 10: Bình đẳng giới trong các lĩnh vực",
+        "page_number": 60
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: QUYỀN BÌNH ĐẲNG CỦA CÔNG DÂN TRƯỚC PHÁP LUẬT",
+        "lesson": "Bài 11: Quyền bình đẳng giữa các dân tộc",
+        "page_number": 68
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: QUYỀN BÌNH ĐẲNG CỦA CÔNG DÂN TRƯỚC PHÁP LUẬT",
+        "lesson": "Bài 12: Quyền bình đẳng giữa các tôn giáo",
+        "page_number": 75
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: MỘT SỐ QUYỀN DÂN CHỦ CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 13: Quyền và nghĩa vụ của công dân trong tham gia quản lí nhà nước và xã hội",
+        "page_number": 81
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: MỘT SỐ QUYỀN DÂN CHỦ CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 14: Quyền và nghĩa vụ của công dân về bầu cử và ứng cử",
+        "page_number": 86
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: MỘT SỐ QUYỀN DÂN CHỦ CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 15: Quyền và nghĩa vụ của công dân về khiếu nại, tố cáo",
+        "page_number": 94
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: MỘT SỐ QUYỀN DÂN CHỦ CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 16: Quyền và nghĩa vụ của công dân về bảo vệ Tổ quốc",
+        "page_number": 102
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: MỘT SỐ QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 17: Quyền bất khả xâm phạm về thân thể và quyền được pháp luật bảo hộ về tính mạng, sức khoẻ, danh dự, nhân phẩm của công dân",
+        "page_number": 108
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: MỘT SỐ QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 18: Quyền bất khả xâm phạm về chỗ ở của công dân",
+        "page_number": 117
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: MỘT SỐ QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 19: Quyền được bảo đảm an toàn và bí mật thư tín, điện thoại, điện tín của công dân",
+        "page_number": 122
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: MỘT SỐ QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 20: Quyền và nghĩa vụ của công dân về tự do ngôn luận, báo chí và tiếp cận thông tin",
+        "page_number": 128
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: MỘT SỐ QUYỀN TỰ DO CƠ BẢN CỦA CÔNG DÂN",
+        "lesson": "Bài 21: Quyền và nghĩa vụ của công dân về tự do tín ngưỡng và tôn giáo",
+        "page_number": 136
+      }
+    ]
+  },
+  "GDKTPL 12_xinhe-10.3.25.pdf": {
+    "file": "GDKTPL 12_xinhe-10.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "CHỦ ĐỀ 1: TĂNG TRƯỞNG VÀ PHÁT TRIỂN KINH TẾ",
+        "lesson": "Bài 1: Tăng trưởng và phát triển kinh tế",
+        "page_number": 6
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: HỘI NHẬP KINH TẾ QUỐC TẾ",
+        "lesson": "Bài 2: Hội nhập kinh tế quốc tế",
+        "page_number": 18
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: BẢO HIỂM VÀ AN SINH XÃ HỘI",
+        "lesson": "Bài 3: Bảo hiểm",
+        "page_number": 27
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: BẢO HIỂM VÀ AN SINH XÃ HỘI",
+        "lesson": "Bài 4: An sinh xã hội",
+        "page_number": 33
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: LẬP KẾ HOẠCH KINH DOANH",
+        "lesson": "Bài 5: Lập kế hoạch kinh doanh",
+        "page_number": 39
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TRÁCH NHIỆM XÃ HỘI CỦA DOANH NGHIỆP",
+        "lesson": "Bài 6: Trách nhiệm xã hội của doanh nghiệp",
+        "page_number": 46
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: QUẢN LÍ THU, CHI TRONG GIA ĐÌNH",
+        "lesson": "Bài 7: Quản lí thu, chi trong gia đình",
+        "page_number": 52
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: MỘT SỐ QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN VỀ KINH TẾ",
+        "lesson": "Bài 8: Quyền và nghĩa vụ của công dân về kinh doanh và nộp thuế",
+        "page_number": 59
+      },
+      {
+        "topic": "CHỦ ĐỀ 7: MỘT SỐ QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN VỀ KINH TẾ",
+        "lesson": "Bài 9: Quyền và nghĩa vụ của công dân về sở hữu tài sản và nghĩa vụ tôn trọng tài sản của người khác",
+        "page_number": 67
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN VỀ VĂN HOÁ, XÃ HỘI",
+        "lesson": "Bài 10: Quyền và nghĩa vụ của công dân trong hôn nhân và gia đình",
+        "page_number": 74
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN VỀ VĂN HOÁ, XÃ HỘI",
+        "lesson": "Bài 11: Quyền và nghĩa vụ của công dân trong học tập",
+        "page_number": 84
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN VỀ VĂN HOÁ, XÃ HỘI",
+        "lesson": "Bài 12: Quyền và nghĩa vụ của công dân trong bảo vệ, chăm sóc sức khoẻ và bảo đảm an sinh xã hội",
+        "page_number": 90
+      },
+      {
+        "topic": "CHỦ ĐỀ 8: QUYỀN VÀ NGHĨA VỤ CỦA CÔNG DÂN VỀ VĂN HOÁ, XÃ HỘI",
+        "lesson": "Bài 13: Quyền và nghĩa vụ của công dân trong bảo vệ di sản văn hoá, môi trường và tài nguyên thiên nhiên",
+        "page_number": 97
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: MỘT SỐ VẤN ĐỀ CƠ BẢN CỦA LUẬT QUỐC TẾ",
+        "lesson": "Bài 14: Một số vấn đề chung về pháp luật quốc tế",
+        "page_number": 103
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: MỘT SỐ VẤN ĐỀ CƠ BẢN CỦA LUẬT QUỐC TẾ",
+        "lesson": "Bài 15: Công pháp quốc tế về dân cư, lãnh thổ và chủ quyền quốc gia",
+        "page_number": 111
+      },
+      {
+        "topic": "CHỦ ĐỀ 9: MỘT SỐ VẤN ĐỀ CƠ BẢN CỦA LUẬT QUỐC TẾ",
+        "lesson": "Bài 16: Nguyên tắc cơ bản của Tổ chức Thương mại Thế giới và hợp đồng thương mại quốc tế",
+        "page_number": 125
+      }
+    ]
+  },
+  "SHS _GDCD 6_ruot_KNTT (TB2025) (12.3.2025).pdf": {
+    "file": "SHS _GDCD 6_ruot_KNTT (TB2025) (12.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "",
+        "lesson": "Bài 1: Tự hào về truyền thống gia đình, dòng họ",
+        "page_number": 5
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 2: Yêu thương con người",
+        "page_number": 9
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 3: Siêng năng, kiên trì",
+        "page_number": 13
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 4: Tôn trọng sự thật",
+        "page_number": 17
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 5: Tự lập",
+        "page_number": 22
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 6: Tự nhận thức bản thân",
+        "page_number": 26
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 7: Ứng phó với tình huống nguy hiểm",
+        "page_number": 30
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 8: Tiết kiệm",
+        "page_number": 35
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 9: Công dân nước Cộng hoà xã hội chủ nghĩa Việt Nam",
+        "page_number": 41
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 10: Quyền và nghĩa vụ cơ bản của công dân",
+        "page_number": 45
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 11: Quyền cơ bản của trẻ em",
+        "page_number": 50
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 12: Thực hiện quyền trẻ em",
+        "page_number": 55
+      }
+    ]
+  },
+  "SHS Dao duc 3 ruột (TB2025)_KNTT (6.3.2025).pdf": {
+    "file": "SHS Dao duc 3 ruột (TB2025)_KNTT (6.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "EM YÊU TỔ QUỐC VIỆT NAM",
+        "lesson": "Bài 1: Chào cờ và hát Quốc ca",
+        "page_number": 5
+      },
+      {
+        "topic": "EM YÊU TỔ QUỐC VIỆT NAM",
+        "lesson": "Bài 2: Tự hào Tổ quốc Việt Nam",
+        "page_number": 9
+      },
+      {
+        "topic": "QUAN TÂM HÀNG XÓM LÁNG GIỀNG",
+        "lesson": "Bài 3: Quan tâm hàng xóm láng giềng",
+        "page_number": 16
+      },
+      {
+        "topic": "HAM HỌC HỎI",
+        "lesson": "Bài 4: Ham học hỏi",
+        "page_number": 22
+      },
+      {
+        "topic": "GIỮ LỜI HỨA",
+        "lesson": "Bài 5: Giữ lời hứa",
+        "page_number": 26
+      },
+      {
+        "topic": "TÍCH CỰC HOÀN THÀNH NHIỆM VỤ",
+        "lesson": "Bài 6: Tích cực hoàn thành nhiệm vụ",
+        "page_number": 34
+      },
+      {
+        "topic": "KHÁM PHÁ BẢN THÂN",
+        "lesson": "Bài 7: Khám phá bản thân",
+        "page_number": 42
+      },
+      {
+        "topic": "XỬ LÍ BẤT HOÀ VỚI BẠN BÈ",
+        "lesson": "Bài 8: Xử lí bất hoà với bạn bè",
+        "page_number": 49
+      },
+      {
+        "topic": "TUÂN THỦ QUY TẮC AN TOÀN GIAO THÔNG",
+        "lesson": "Bài 9: Đi bộ an toàn",
+        "page_number": 57
+      },
+      {
+        "topic": "TUÂN THỦ QUY TẮC AN TOÀN GIAO THÔNG",
+        "lesson": "Bài 10: An toàn khi tham gia các phương tiện giao thông",
+        "page_number": 62
+      }
+    ]
+  },
+  "SHS GDCD 7 ruot(TB2025)- KNTT (14.3.2025).pdf": {
+    "file": "SHS GDCD 7 ruot(TB2025)- KNTT (14.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "",
+        "lesson": "Bài 1: Tự hào về truyền thống quê hương",
+        "page_number": 5
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 2: Quan tâm, cảm thông và chia sẻ",
+        "page_number": 10
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 3: Học tập tự giác, tích cực",
+        "page_number": 14
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 4: Giữ chữ tín",
+        "page_number": 18
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 5: Bảo tồn di sản văn hoá",
+        "page_number": 24
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 6: Ứng phó với tâm lí căng thẳng",
+        "page_number": 31
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 7: Phòng, chống bạo lực học đường",
+        "page_number": 38
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 8: Quản lí tiền",
+        "page_number": 44
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 9: Phòng, chống tệ nạn xã hội",
+        "page_number": 50
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 10: Quyền và nghĩa vụ của công dân trong gia đình",
+        "page_number": 56
+      }
+    ]
+  },
+  "SHS GDCD 8-xinhe-6.3.25.pdf": {
+    "file": "SHS GDCD 8-xinhe-6.3.25.pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "",
+        "lesson": "Bài 1: Tự hào về truyền thống dân tộc Việt Nam",
+        "page_number": 5
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 2: Tôn trọng sự đa dạng của các dân tộc",
+        "page_number": 10
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 3: Lao động cần cù, sáng tạo",
+        "page_number": 16
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 4: Bảo vệ lẽ phải",
+        "page_number": 20
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 5: Bảo vệ môi trường và tài nguyên thiên nhiên",
+        "page_number": 25
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 6: Xác định mục tiêu cá nhân",
+        "page_number": 35
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 7: Phòng, chống bạo lực gia đình",
+        "page_number": 41
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 8: Lập kế hoạch chi tiêu",
+        "page_number": 48
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 9: Phòng ngừa tai nạn vũ khí, cháy, nổ và các chất độc hại",
+        "page_number": 52
+      },
+      {
+        "topic": "",
+        "lesson": "Bài 10: Quyền và nghĩa vụ lao động của công dân",
+        "page_number": 59
+      }
+    ]
+  },
+  "SHS GDKTPL 10 ruot (TB2025)- KNTT (14.3.2025).pdf": {
+    "file": "SHS GDKTPL 10 ruot (TB2025)- KNTT (14.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "Chủ đề 1: NỀN KINH TẾ VÀ CÁC CHỦ THỂ CỦA NỀN KINH TẾ",
+        "lesson": "Bài 1: Các hoạt động kinh tế cơ bản trong đời sống xã hội",
+        "page_number": 6
+      },
+      {
+        "topic": "Chủ đề 1: NỀN KINH TẾ VÀ CÁC CHỦ THỂ CỦA NỀN KINH TẾ",
+        "lesson": "Bài 2: Các chủ thể của nền kinh tế",
+        "page_number": 11
+      },
+      {
+        "topic": "Chủ đề 2: THỊ TRƯỜNG VÀ CƠ CHẾ THỊ TRƯỜNG",
+        "lesson": "Bài 3: Thị trường",
+        "page_number": 17
+      },
+      {
+        "topic": "Chủ đề 2: THỊ TRƯỜNG VÀ CƠ CHẾ THỊ TRƯỜNG",
+        "lesson": "Bài 4: Cơ chế thị trường",
+        "page_number": 21
+      },
+      {
+        "topic": "Chủ đề 3: NGÂN SÁCH NHÀ NƯỚC VÀ THUẾ",
+        "lesson": "Bài 5: Ngân sách nhà nước",
+        "page_number": 26
+      },
+      {
+        "topic": "Chủ đề 3: NGÂN SÁCH NHÀ NƯỚC VÀ THUẾ",
+        "lesson": "Bài 6: Thuế",
+        "page_number": 33
+      },
+      {
+        "topic": "Chủ đề 4: SẢN XUẤT KINH DOANH VÀ CÁC MÔ HÌNH SẢN XUẤT KINH DOANH",
+        "lesson": "Bài 7: Sản xuất kinh doanh và các mô hình sản xuất kinh doanh",
+        "page_number": 39
+      },
+      {
+        "topic": "Chủ đề 5: TÍN DỤNG VÀ CÁCH SỬ DỤNG CÁC DỊCH VỤ TÍN DỤNG TRONG ĐỜI SỐNG",
+        "lesson": "Bài 8: Tín dụng và vai trò của tín dụng trong đời sống",
+        "page_number": 48
+      },
+      {
+        "topic": "Chủ đề 5: TÍN DỤNG VÀ CÁCH SỬ DỤNG CÁC DỊCH VỤ TÍN DỤNG TRONG ĐỜI SỐNG",
+        "lesson": "Bài 9: Dịch vụ tín dụng",
+        "page_number": 52
+      },
+      {
+        "topic": "Chủ đề 6: LẬP KẾ HOẠCH TÀI CHÍNH CÁ NHÂN",
+        "lesson": "Bài 10: Lập kế hoạch tài chính cá nhân",
+        "page_number": 61
+      },
+      {
+        "topic": "Chủ đề 7: PHÁP LUẬT NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 11: Khái niệm, đặc điểm và vai trò của pháp luật",
+        "page_number": 71
+      },
+      {
+        "topic": "Chủ đề 7: PHÁP LUẬT NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 12: Hệ thống pháp luật và văn bản pháp luật Việt Nam",
+        "page_number": 76
+      },
+      {
+        "topic": "Chủ đề 7: PHÁP LUẬT NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 13: Thực hiện pháp luật",
+        "page_number": 83
+      },
+      {
+        "topic": "Chủ đề 8: HIẾN PHÁP NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 14: Giới thiệu về Hiến pháp nước Cộng hoà xã hội chủ nghĩa Việt Nam",
+        "page_number": 88
+      },
+      {
+        "topic": "Chủ đề 8: HIẾN PHÁP NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 15: Nội dung cơ bản của Hiến pháp về chế độ chính trị",
+        "page_number": 93
+      },
+      {
+        "topic": "Chủ đề 8: HIẾN PHÁP NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 16: Quyền con người, quyền và nghĩa vụ cơ bản của công dân trong Hiến pháp",
+        "page_number": 98
+      },
+      {
+        "topic": "Chủ đề 8: HIẾN PHÁP NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 17: Nội dung cơ bản của Hiến pháp về kinh tế, văn hoá, xã hội, giáo dục, khoa học, công nghệ, môi trường",
+        "page_number": 103
+      },
+      {
+        "topic": "Chủ đề 8: HIẾN PHÁP NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 18: Nội dung cơ bản của Hiến pháp về bộ máy nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam",
+        "page_number": 109
+      },
+      {
+        "topic": "Chủ đề 9: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 19: Đặc điểm, cấu trúc và nguyên tắc hoạt động của hệ thống chính trị Việt Nam",
+        "page_number": 115
+      },
+      {
+        "topic": "Chủ đề 9: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 20: Đặc điểm, nguyên tắc tổ chức và hoạt động của bộ máy nhà nước Cộng hoà xã hội chủ nghĩa Việt Nam",
+        "page_number": 123
+      },
+      {
+        "topic": "Chủ đề 9: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 21: Quốc hội, Chủ tịch nước, Chính phủ nước Cộng hoà xã hội chủ nghĩa Việt Nam",
+        "page_number": 131
+      },
+      {
+        "topic": "Chủ đề 9: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 22: Toà án nhân dân và Viện kiểm sát nhân dân",
+        "page_number": 140
+      },
+      {
+        "topic": "Chủ đề 9: HỆ THỐNG CHÍNH TRỊ NƯỚC CỘNG HOÀ XÃ HỘI CHỦ NGHĨA VIỆT NAM",
+        "lesson": "Bài 23: Hội đồng nhân dân và Uỷ ban nhân dân",
+        "page_number": 146
+      }
+    ]
+  },
+  "SHS GDTC 4-xinhe-6.3.25.pdf": {
+    "file": "SHS GDTC 4-xinhe-6.3.25.pdf",
+    "toc_page_index": 91,
+    "items": [
+      {
+        "topic": "Chủ đề 1: Đội hình đội ngũ",
+        "lesson": "Bài 1: Đi đều vòng bên phải",
+        "page_number": 8
+      },
+      {
+        "topic": "Chủ đề 1: Đội hình đội ngũ",
+        "lesson": "Bài 2: Đi đều vòng bên trái",
+        "page_number": 13
+      },
+      {
+        "topic": "Chủ đề 1: Đội hình đội ngũ",
+        "lesson": "Bài 3: Đi đều vòng sau",
+        "page_number": 17
+      },
+      {
+        "topic": "Chủ đề 2: Bài tập thể dục",
+        "lesson": "Bài 1: Động tác vươn thở, động tác tay, động tác chân với vòng",
+        "page_number": 24
+      },
+      {
+        "topic": "Chủ đề 2: Bài tập thể dục",
+        "lesson": "Bài 2: Động tác lườn, động tác lưng – bụng, động tác toàn thân với vòng",
+        "page_number": 29
+      },
+      {
+        "topic": "Chủ đề 2: Bài tập thể dục",
+        "lesson": "Bài 3: Động tác nhảy, động tác điều hoà với vòng",
+        "page_number": 33
+      },
+      {
+        "topic": "Chủ đề 3: Tư thế và kĩ năng vận động cơ bản",
+        "lesson": "Bài 1: Bài tập rèn luyện kĩ năng thăng bằng",
+        "page_number": 37
+      },
+      {
+        "topic": "Chủ đề 3: Tư thế và kĩ năng vận động cơ bản",
+        "lesson": "Bài 2: Bài tập rèn luyện kĩ năng bật xa",
+        "page_number": 42
+      },
+      {
+        "topic": "Chủ đề 3: Tư thế và kĩ năng vận động cơ bản",
+        "lesson": "Bài 3: Bài tập rèn luyện kĩ năng bật cao",
+        "page_number": 47
+      },
+      {
+        "topic": "Chủ đề 3: Tư thế và kĩ năng vận động cơ bản",
+        "lesson": "Bài 4: Nhảy dây",
+        "page_number": 51
+      },
+      {
+        "topic": "Chủ đề 1: Môn Bóng rổ",
+        "lesson": "Bài 1: Các động tác làm tăng khả năng điều khiển bóng",
+        "page_number": 56
+      },
+      {
+        "topic": "Chủ đề 1: Môn Bóng rổ",
+        "lesson": "Bài 2: Động tác tại chỗ dẫn bóng theo hình chữ V, dẫn bóng vượt chướng ngại vật",
+        "page_number": 61
+      },
+      {
+        "topic": "Chủ đề 1: Môn Bóng rổ",
+        "lesson": "Bài 3: Động tác chuyền, bắt bóng bật đất bằng hai tay trước ngực",
+        "page_number": 65
+      },
+      {
+        "topic": "Chủ đề 1: Môn Bóng rổ",
+        "lesson": "Bài 4: Động tác ném rổ bằng một tay trên vai",
+        "page_number": 68
+      },
+      {
+        "topic": "Chủ đề 2: Môn Bơi",
+        "lesson": "Bài 1: Động tác chân kiểu bơi ếch",
+        "page_number": 71
+      },
+      {
+        "topic": "Chủ đề 2: Môn Bơi",
+        "lesson": "Bài 2: Động tác tay kiểu bơi ếch",
+        "page_number": 78
+      },
+      {
+        "topic": "Chủ đề 2: Môn Bơi",
+        "lesson": "Bài 3: Động tác phối hợp trong bơi ếch",
+        "page_number": 84
+      }
+    ]
+  },
+  "SHS_ Dao duc 1_Ruot_KNTT (TB2025) (10.3.2025).pdf": {
+    "file": "SHS_ Dao duc 1_Ruot_KNTT (TB2025) (10.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "TỰ CHĂM SÓC BẢN THÂN",
+        "lesson": "Bài 1: Em giữ sạch đôi tay",
+        "page_number": 6
+      },
+      {
+        "topic": "TỰ CHĂM SÓC BẢN THÂN",
+        "lesson": "Bài 2: Em giữ sạch răng miệng",
+        "page_number": 8
+      },
+      {
+        "topic": "TỰ CHĂM SÓC BẢN THÂN",
+        "lesson": "Bài 3: Em tắm, gội sạch sẽ",
+        "page_number": 10
+      },
+      {
+        "topic": "TỰ CHĂM SÓC BẢN THÂN",
+        "lesson": "Bài 4: Em giữ trang phục gọn gàng, sạch sẽ",
+        "page_number": 12
+      },
+      {
+        "topic": "YÊU THƯƠNG GIA ĐÌNH",
+        "lesson": "Bài 5: Gia đình của em",
+        "page_number": 14
+      },
+      {
+        "topic": "QUAN TÂM, CHĂM SÓC NGƯỜI THÂN TRONG GIA ĐÌNH",
+        "lesson": "Bài 6: Lễ phép, vâng lời ông bà, cha mẹ, anh chị",
+        "page_number": 20
+      },
+      {
+        "topic": "QUAN TÂM, CHĂM SÓC NGƯỜI THÂN TRONG GIA ĐÌNH",
+        "lesson": "Bài 7: Quan tâm, chăm sóc ông bà",
+        "page_number": 22
+      },
+      {
+        "topic": "QUAN TÂM, CHĂM SÓC NGƯỜI THÂN TRONG GIA ĐÌNH",
+        "lesson": "Bài 8: Quan tâm, chăm sóc cha mẹ",
+        "page_number": 24
+      },
+      {
+        "topic": "QUAN TÂM, CHĂM SÓC NGƯỜI THÂN TRONG GIA ĐÌNH",
+        "lesson": "Bài 9: Chăm sóc, giúp đỡ em nhỏ",
+        "page_number": 26
+      },
+      {
+        "topic": "THỰC HIỆN NỘI QUY TRƯỜNG, LỚP",
+        "lesson": "Bài 10: Đi học đúng giờ",
+        "page_number": 28
+      },
+      {
+        "topic": "THỰC HIỆN NỘI QUY TRƯỜNG, LỚP",
+        "lesson": "Bài 11: Học bài và làm bài đầy đủ",
+        "page_number": 30
+      },
+      {
+        "topic": "THỰC HIỆN NỘI QUY TRƯỜNG, LỚP",
+        "lesson": "Bài 12: Giữ trật tự trong trường, lớp",
+        "page_number": 32
+      },
+      {
+        "topic": "THỰC HIỆN NỘI QUY TRƯỜNG, LỚP",
+        "lesson": "Bài 13: Giữ gìn tài sản của trường, lớp",
+        "page_number": 34
+      },
+      {
+        "topic": "THỰC HIỆN NỘI QUY TRƯỜNG, LỚP",
+        "lesson": "Bài 14: Giữ vệ sinh trường, lớp",
+        "page_number": 36
+      },
+      {
+        "topic": "SINH HOẠT NỀN NẾP",
+        "lesson": "Bài 15: Gọn gàng, ngăn nắp",
+        "page_number": 38
+      },
+      {
+        "topic": "SINH HOẠT NỀN NẾP",
+        "lesson": "Bài 16: Học tập, sinh hoạt đúng giờ",
+        "page_number": 40
+      },
+      {
+        "topic": "Chủ đề 6: Tự giác làm việc của mình",
+        "lesson": "Bài 17: Tự giác học tập",
+        "page_number": 42
+      },
+      {
+        "topic": "Chủ đề 6: Tự giác làm việc của mình",
+        "lesson": "Bài 18: Tự giác tham gia các hoạt động ở trường",
+        "page_number": 44
+      },
+      {
+        "topic": "Chủ đề 6: Tự giác làm việc của mình",
+        "lesson": "Bài 19: Tự giác làm việc nhà",
+        "page_number": 46
+      },
+      {
+        "topic": "Chủ đề 7: Thật thà",
+        "lesson": "Bài 20: Không nói dối",
+        "page_number": 48
+      },
+      {
+        "topic": "Chủ đề 7: Thật thà",
+        "lesson": "Bài 21: Không tự ý lấy và sử dụng đồ của người khác",
+        "page_number": 50
+      },
+      {
+        "topic": "Chủ đề 7: Thật thà",
+        "lesson": "Bài 22: Nhặt được của rơi trả lại người đánh mất",
+        "page_number": 52
+      },
+      {
+        "topic": "Chủ đề 7: Thật thà",
+        "lesson": "Bài 23: Biết nhận lỗi",
+        "page_number": 54
+      },
+      {
+        "topic": "Chủ đề 8: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 24: Phòng, tránh tai nạn giao thông",
+        "page_number": 56
+      },
+      {
+        "topic": "Chủ đề 8: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 25: Phòng, tránh đuối nước",
+        "page_number": 58
+      },
+      {
+        "topic": "Chủ đề 8: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 26: Phòng, tránh bỏng",
+        "page_number": 60
+      },
+      {
+        "topic": "Chủ đề 8: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 27: Phòng, tránh thương tích do ngã",
+        "page_number": 62
+      },
+      {
+        "topic": "Chủ đề 8: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 28: Phòng, tránh điện giật",
+        "page_number": 64
+      },
+      {
+        "topic": "Chủ đề 8: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 29: Phòng, tránh ngộ độc thực phẩm",
+        "page_number": 66
+      },
+      {
+        "topic": "Chủ đề 8: Phòng, tránh tai nạn, thương tích",
+        "lesson": "Bài 30: Phòng, tránh xâm hại",
+        "page_number": 68
+      }
+    ]
+  },
+  "SHS_Dao duc 2_ ruot+xinhe ( TB2025)- KNTT (17.2.2025).pdf": {
+    "file": "SHS_Dao duc 2_ ruot+xinhe ( TB2025)- KNTT (17.2.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "QUÊ HƯƠNG EM",
+        "lesson": "Bài 1: Vẻ đẹp quê hương em",
+        "page_number": 5
+      },
+      {
+        "topic": "QUÊ HƯƠNG EM",
+        "lesson": "Bài 2: Em yêu quê hương",
+        "page_number": 9
+      },
+      {
+        "topic": "KÍNH TRỌNG THẦY GIÁO, CÔ GIÁO VÀ YÊU QUÝ BẠN BÈ",
+        "lesson": "Bài 3: Kính trọng thầy giáo, cô giáo",
+        "page_number": 14
+      },
+      {
+        "topic": "KÍNH TRỌNG THẦY GIÁO, CÔ GIÁO VÀ YÊU QUÝ BẠN BÈ",
+        "lesson": "Bài 4: Yêu quý bạn bè",
+        "page_number": 18
+      },
+      {
+        "topic": "QUÝ TRỌNG THỜI GIAN",
+        "lesson": "Bài 5: Quý trọng thời gian",
+        "page_number": 23
+      },
+      {
+        "topic": "NHẬN LỖI VÀ SỬA LỖI",
+        "lesson": "Bài 6: Nhận lỗi và sửa lỗi",
+        "page_number": 29
+      },
+      {
+        "topic": "BẢO QUẢN ĐỒ DÙNG CÁ NHÂN VÀ GIA ĐÌNH",
+        "lesson": "Bài 7: Bảo quản đồ dùng cá nhân",
+        "page_number": 33
+      },
+      {
+        "topic": "BẢO QUẢN ĐỒ DÙNG CÁ NHÂN VÀ GIA ĐÌNH",
+        "lesson": "Bài 8: Bảo quản đồ dùng gia đình",
+        "page_number": 37
+      },
+      {
+        "topic": "THỂ HIỆN CẢM XÚC BẢN THÂN",
+        "lesson": "Bài 9: Cảm xúc của em",
+        "page_number": 41
+      },
+      {
+        "topic": "THỂ HIỆN CẢM XÚC BẢN THÂN",
+        "lesson": "Bài 10: Kiềm chế cảm xúc tiêu cực",
+        "page_number": 45
+      },
+      {
+        "topic": "TÌM KIẾM SỰ HỖ TRỢ",
+        "lesson": "Bài 11: Tìm kiếm sự hỗ trợ khi ở nhà",
+        "page_number": 51
+      },
+      {
+        "topic": "TÌM KIẾM SỰ HỖ TRỢ",
+        "lesson": "Bài 12: Tìm kiếm sự hỗ trợ khi ở trường",
+        "page_number": 55
+      },
+      {
+        "topic": "TÌM KIẾM SỰ HỖ TRỢ",
+        "lesson": "Bài 13: Tìm kiếm sự hỗ trợ ở nơi công cộng",
+        "page_number": 59
+      },
+      {
+        "topic": "TUÂN THỦ QUY ĐỊNH NƠI CÔNG CỘNG",
+        "lesson": "Bài 14: Tìm hiểu quy định nơi công cộng",
+        "page_number": 62
+      },
+      {
+        "topic": "TUÂN THỦ QUY ĐỊNH NƠI CÔNG CỘNG",
+        "lesson": "Bài 15: Em tuân thủ quy định nơi công cộng",
+        "page_number": 66
+      }
+    ]
+  }
+}

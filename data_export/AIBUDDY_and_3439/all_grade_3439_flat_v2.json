@@ -1,0 +1,602 @@
+[
+  {
+    "id": "1.A1.1",
+    "yeu_cau_can_dat": "- Nhận biết và mô tả được rằng con người có nhiều  loại cảm xúc khác nhau (ví dụ: vui, buồn, giận dữ, sợ hãi, ngạc nhiên...), đồng  thời nêu ví dụ cụ thể cho từng loại cảm xúc.  - Biết được rằng cảm xúc là đặc trưng của con người  (và sinh vật có hệ thần kinh), giúp con người phản ứng, giao tiếp và đưa ra quyết  định trong các tình huống khác nhau.  - Biết được rằng AI không có cảm xúc thật, chỉ có  thể mô phỏng hoặc nhận diện cảm xúc của con người thông qua dữ liệu, chứ  không trải nghiệm cảm xúc như con người."
+  },
+  {
+    "id": "1.A1.2",
+    "yeu_cau_can_dat": "- Biết được rằng việc AI thể hiện cảm xúc (ví dụ:  cười, buồn, ngạc nhiên, tức giận trên màn hình hoặc qua giọng nói) là do con  người lập trình hoặc thiết kế trước, chứ AI không thật sự có cảm xúc như con  người.  - Nêu được một số ví dụ minh họa (như robot cười  khi người dùng kể chuyện vui, hoặc trợ lý ảo nói “Tôi rất vui được giúp bạn”),  và giải thích được rằng những biểu hiện này chỉ là phản ứng được lập trình sẵn."
+  },
+  {
+    "id": "1.A2.1",
+    "yeu_cau_can_dat": "- Biết được các cách mà AI thể hiện cảm xúc qua  hình ảnh, giọng nói hoặc hành vi (ví dụ: biểu tượng khuôn mặt vui, giọng nói  thân thiện, hoặc lời chào dễ thương).  - Hiểu được rằng những biểu hiện này giúp AI giao  tiếp tự nhiên hơn với con người, khiến người dùng cảm thấy thoải mái, gần gũi  và dễ hợp tác hơn."
+  },
+  {
+    "id": "1.A2.2",
+    "yeu_cau_can_dat": "- Nhận biết và kể tên được một số sản phẩm hoặc  thiết bị có sử dụng trí tuệ nhân tạo (ví dụ: loa thông minh, điện thoại có trợ  lý ảo, robot hút bụi, xe tự lái, camera nhận diện khuôn mặt, ứng dụng dịch  ngôn ngữ...).  - Mô tả được công dụng chính của từng sản phẩm và  cách AI giúp sản phẩm hoạt động thông minh hơn (ví dụ: loa thông minh hiểu lệnh  bằng giọng nói; robot hút bụi tự tìm đường và tránh chướng ngại vật)."
+  },
+  {
+    "id": "1.B1.1",
+    "yeu_cau_can_dat": "- Nhận biết và nêu được ví dụ một số hành vi sử dụng  AI có thể gây hại cho người khác."
+  },
+  {
+    "id": "1.B3.1",
+    "yeu_cau_can_dat": "- Biết được rằng không được phép sử dụng AI với mục  đích làm hại người khác.  - Nêu được ví dụ về việc con người sử dụng AI  đúng cách, vì mục đích tốt đẹp."
+  },
+  {
+    "id": "1.C1.1",
+    "yeu_cau_can_dat": "- Nhận biết được AI trong một số ví dụ cụ thể và  đơn giản về AI.  - Nhận diện được một số công cụ AI quen thuộc và  phổ biến trên điện thoại hoặc máy tính bảng (ví dụ: trợ lý ảo, nhận diện  khuôn mặt, ...)."
+  },
+  {
+    "id": "1.C1.2",
+    "yeu_cau_can_dat": "- Nhận biết được các thiết bị AI có các bộ phận  giống với bộ phận của con người (ví dụ: camera là ‘mắt’ và micro là ‘tai’ của  các thiết bị đó). Các ví dụ có thể tìm hiểu qua các thiết bị điện tử hoặc mô  hình (không cần sử dụng điện) của rô-bốt.  - Hiểu được AI có khả năng hiểu các mệnh lệnh đơn  giản của con người, trò chuyện theo kịch bản định sẵn.  - Hiểu được AI có khả năng xử lý hình ảnh nhận được  để nhận diện các đồ vật.  - Hiểu được AI có khả năng xử lý âm thanh để phân  biệt các loại âm thanh khác nhau."
+  },
+  {
+    "id": "1.D1.1",
+    "yeu_cau_can_dat": "- Nêu được ví dụ về một tình huống mà AI “học” từ  hình ảnh hoặc thông tin do con người cung cấp (ví dụ: AI học nhận biết con  mèo, quả táo...).  - Trình bày được bằng lời rằng để AI trả lời đúng  hoặc nhận biết chính xác, cần có nhiều ví dụ đúng và khác nhau để AI học."
+  },
+  {
+    "id": "1.D2.1",
+    "yeu_cau_can_dat": "- Nhận biết và so sánh được các ví dụ cụ thể về hệ  thống AI: có loại chỉ làm được một việc (như nhận biết hình ảnh), có loại có  thể làm nhiều việc khác nhau (như lắng nghe - trả lời, thực hiện theo lệnh...)."
+  },
+  {
+    "id": "2.A1.1",
+    "yeu_cau_can_dat": "- Nhận biết và mô tả được một số tình huống trong  cuộc sống mà AI có thể hỗ trợ con người hiệu quả, chẳng hạn như: sử dụng AI để  dịch ngôn ngữ, tìm kiếm thông tin nhanh, phát hiện lỗi chính tả, hoặc điều  khiển thiết bị thông minh trong nhà, .  - Nhận biết và mô tả được một số tình huống trong  cuộc sống mà không nên hoặc cần thận trọng khi sử dụng AI, ví dụ: khi AI có  thể làm lộ thông tin cá nhân (như khuôn mặt, địa chỉ, dữ liệu giọng nói); khi  AI thay thế hoàn toàn sự cảm xúc của con người, dẫn đến sự thiếu trách nhiệm."
+  },
+  {
+    "id": "2.A1.2",
+    "yeu_cau_can_dat": "- Nêu được ví dụ cụ thể về tình huống cần con người  giám sát AI (ví dụ: người lái xe vẫn cần quan sát khi xe tự lái hoạt động;  bác sĩ cần kiểm tra lại kết quả do AI gợi ý).  - Thể hiện được thái độ đúng đắn khi sử dụng AI:  biết tin tưởng vào công nghệ ở mức hợp lý, nhưng vẫn có trách nhiệm và sự kiểm  soát của con người."
+  },
+  {
+    "id": "2.A2.1",
+    "yeu_cau_can_dat": "- Nhận biết và mô tả được một số thiết bị hoặc ứng  dụng trong gia đình có sử dụng trí tuệ nhân tạo (AI), chẳng hạn như loa thông  minh, robot hút bụi, máy điều hòa tự động điều chỉnh nhiệt độ, camera nhận diện  người trong nhà, hoặc tivi thông minh gợi ý chương trình yêu thích.  - Biết được rằng mục đích của các công nghệ và sản  phẩm có AI trong gia đình là hỗ trợ con người trong sinh hoạt hằng ngày, giúp  tiết kiệm thời gian, giảm công việc nhà, và nâng cao sự tiện nghi, an toàn."
+  },
+  {
+    "id": "2.A2.2",
+    "yeu_cau_can_dat": "- Nhận biết và kể tên được các đối tượng trong  gia đình mà AI có thể hỗ trợ, bao gồm: người lớn tuổi, cha mẹ, trẻ em, cả gia  đình.  - Biết được rằng mục tiêu của AI trong bối cảnh  gia đình là hỗ trợ con người trong cuộc sống hằng ngày, giúp mọi thành viên  tiện nghi hơn, an toàn hơn và có nhiều thời gian cho nhau hơn."
+  },
+  {
+    "id": "2.A3.1",
+    "yeu_cau_can_dat": "- Nhận biết và mô tả được rằng mỗi lần con người  nói chuyện, đặt câu hỏi, tìm kiếm, hoặc đưa ra lựa chọn với các hệ thống AI  (như trợ lý ảo, chatbot, ứng dụng gợi ý video hoặc nhạc), thì AI sẽ ghi nhận  dữ liệu để học hỏi cách con người suy nghĩ và phản hồi.  - Hiểu được rằng con người có vai trò quan trọng  trong việc “dạy” AI thông qua cách tương tác: khi con người đưa ra phản hồi  đúng, lịch sự, và có trách nhiệm, AI sẽ học được các mẫu thông tin tích cực;  ngược lại, nếu dữ liệu sai lệch hoặc thiếu chính xác, AI có thể học sai."
+  },
+  {
+    "id": "2.B1.1",
+    "yeu_cau_can_dat": "- Nhận biết và nêu được rằng AI đôi khi có thể  thiên kiến, tức là đối xử không công bằng với một số nhóm người.  - Nêu được ví dụ về các tình huống thể hiện sự  thiên kiến của AI.  - Nhận biết và nêu được ví dụ rằng nếu dữ liệu  chưa đa dạng hoặc chưa công bằng thì AI có thể học theo cách thiên vị."
+  },
+  {
+    "id": "2.B3.1",
+    "yeu_cau_can_dat": "- Nhận biết và nêu được ví dụ về quyền sở hữu đối  với sản phẩm do con người hoặc AI tạo ra."
+  },
+  {
+    "id": "2.C1.1",
+    "yeu_cau_can_dat": "- So sánh được ở mức độ cơ bản giữa cách học của  con người và AI.  - Giải thích được ‘dữ liệu’ là những ví dụ (hình ảnh,  âm thanh) mà con người dùng để dạy cho AI."
+  },
+  {
+    "id": "2.C3.1",
+    "yeu_cau_can_dat": "- Biết được AI có thể phân loại đồ vật bằng cách  sử dụng các công cụ mã nguồn mở hoặc miễn phí, chẳng hạn: Teachable Machine,  Google Colab hoặc các ứng dụng AI học máy trực tuyến tương tự.  - So sánh được cách AI phân loại so với cách con  người phân loại.  - Biết được rằng AI có thể phân loại sai."
+  },
+  {
+    "id": "2.D1.1",
+    "yeu_cau_can_dat": "- Nêu được một số vấn đề đơn giản, gần gũi trong  đời sống có thể áp dụng AI để giải quyết."
+  },
+  {
+    "id": "2.D1.2",
+    "yeu_cau_can_dat": "- Thực hành lựa chọn ví dụ phù hợp để “dạy” AI  trong một tình huống cụ thể."
+  },
+  {
+    "id": "2.D2.1",
+    "yeu_cau_can_dat": "- Giải thích được ở mức độ cơ bản về vai trò của  dữ liệu trong việc “dạy” AI trong một tình huống cụ thể.  - Giải thích được ở mức độ cơ bản rằng cần cung cấp  cho AI dữ liệu chính xác, rõ ràng để AI đưa ra kết quả đúng.  - Thực hành lựa chọn được một số ví dụ cơ bản phù  hợp để “dạy” AI trong một tình huống cụ thể."
+  },
+  {
+    "id": "3.A1.1",
+    "yeu_cau_can_dat": "- Nhận biết và nêu được một số cách mà AI có thể hỗ  trợ học sinh trong quá trình học tập, chẳng hạn như: Trợ lý học tập thông  minh, ứng dụng học ngôn ngữ."
+  },
+  {
+    "id": "3.A1.2",
+    "yeu_cau_can_dat": "- Biết được hậu quả của việc phụ thuộc quá mức  vào AI, như: giảm khả năng tư duy độc lập và sáng tạo; mất dần kỹ năng giải  quyết vấn đề; ảnh hưởng đến sự tự tin và bản lĩnh cá nhân.  - Phân biệt được giữa việc sử dụng AI như công cụ  hỗ trợ (đúng đắn, chủ động, có kiểm soát) và việc để AI làm thay toàn bộ (thụ  động, thiếu tự lập)."
+  },
+  {
+    "id": "3.A1.3",
+    "yeu_cau_can_dat": "- Nhận biết và giải thích được rằng trước khi sử  dụng AI, con người cần xem xét cẩn thận những tình huống có thể gây rủi ro hoặc  hậu quả không mong muốn, vì AI không luôn đúng và không hiểu được giá trị đạo  đức hay cảm xúc của con người.  - Hiểu được rằng việc suy nghĩ và kiểm tra trước  khi dùng AI giúp con người phòng tránh rủi ro, bảo vệ an toàn và quyền riêng  tư, đồng thời đảm bảo AI được sử dụng vì mục đích tốt."
+  },
+  {
+    "id": "3.A2.1",
+    "yeu_cau_can_dat": "- Nhận biết và mô tả được một số ứng dụng hoặc  thiết bị có sử dụng AI trong trường học, chẳng hạn như: robot hoặc bảng thông  minh, ứng dụng chấm bài hoặc nhận dạng chữ viết.  - Biết được rằng mục đích của việc sử dụng AI  trong trường học là hỗ trợ giáo viên và học sinh học tập hiệu quả hơn, giúp:  cá nhân hóa việc học theo năng lực từng học sinh; tăng hứng thú học tập thông  qua các hoạt động tương tác."
+  },
+  {
+    "id": "3.A2.2",
+    "yeu_cau_can_dat": "- Nhận biết và nêu được các đối tượng trong trường  học mà AI có thể hỗ trợ, bao gồm: học sinh, giáo viên, ...  - Biết được rằng mục tiêu của AI trong bối cảnh  trường học là hỗ trợ tất cả các thành viên trong cộng đồng giáo dục - giúp việc  dạy và học trở nên dễ dàng, cá nhân hóa, hiệu quả và công bằng hơn."
+  },
+  {
+    "id": "3.A3.1",
+    "yeu_cau_can_dat": "- Biết được một số ví dụ cụ thể về việc AI có thể  sai, như: ứng dụng dịch sai nghĩa từ hoặc câu; AI nhận diện nhầm hình ảnh hoặc  khuôn mặt; chatbot đưa ra thông tin không đúng sự thật.  - Biết được rằng khi sử dụng AI, học sinh cần kiểm  tra lại kết quả, so sánh với nhiều nguồn thông tin khác nhau và trao đổi với  giáo viên hoặc người lớn để xác minh."
+  },
+  {
+    "id": "3.B2.1",
+    "yeu_cau_can_dat": "- Nhận biết và nêu được ví dụ về việc thông tin  hoặc sản phẩm do AI tạo ra có thể không đúng với sự thật."
+  },
+  {
+    "id": "3.B3.1",
+    "yeu_cau_can_dat": "- Biết được rằng con người cần cung cấp dữ liệu  đúng và đa dạng để AI hoạt động chính xác, công bằng.  - Biết được rằng không nên tạo ra hoặc sử dụng AI  cho các mục đích xấu như lừa đảo, bắt nạt hay gây hại cho người khác."
+  },
+  {
+    "id": "3.C4.1",
+    "yeu_cau_can_dat": "- Hiểu về khái niệm dữ liệu thông qua một số ví dụ.  - Phân biệt được đặc trưng và thuộc tính của dữ  liệu."
+  },
+  {
+    "id": "3.C5.1",
+    "yeu_cau_can_dat": "- Hiểu được cấu trúc nếu ... thì ... trong việc  giải quyết tình huống hoặc phân loại.  - Hiểu được một số công cụ AI đơn giản sử dụng cấu  trúc nếu ... thì ..."
+  },
+  {
+    "id": "3.C5.2",
+    "yeu_cau_can_dat": "- Hiểu được đặc điểm chính của học máy là học  trên dữ liệu.  - Nêu được một số tình huống có thể áp dụng học  máy như phân loại rau củ trong nông trại thông minh, dự báo mưa lũ ở miền  Trung, nhận dạng tiếng nói của học sinh nói các tiếng địa phương hoặc ngôn ngữ  dân tộc, và gợi ý bài hát hoặc video phù hợp với lứa tuổi.  - Biết bài toán học máy phân loại và bài toán học  máy dự đoán thông qua tình huống cụ thể và minh họa bằng các công cụ mã nguồn  mở hoặc miễn phí, chẳng hạn: Teachable Machine, Google Colab hoặc các ứng dụng  AI học máy trực tuyến tương tự."
+  },
+  {
+    "id": "3.D1.1",
+    "yeu_cau_can_dat": "- Trình bày được quá trình đơn giản để huấn luyện  AI gồm các bước: thu thập ví dụ và cho AI học từ các ví dụ đó."
+  },
+  {
+    "id": "3.D2.1",
+    "yeu_cau_can_dat": "- Nêu được rằng dữ liệu dùng để dạy AI có thể bị  thiếu, nhầm lẫn hoặc không đúng sự thật.  - Nêu được một số yêu cầu cơ bản đối với dữ liệu  dùng để huấn luyện AI."
+  },
+  {
+    "id": "3.D2.2",
+    "yeu_cau_can_dat": "- Trình bày được ở mức độ đơn giản rằng AI học từ  các ví dụ và dữ liệu do con người cung cấp, nên nếu dữ liệu sai hoặc không tốt  thì AI sẽ không hiệu quả, thậm chí hoạt động sai."
+  },
+  {
+    "id": "4.A1.1",
+    "yeu_cau_can_dat": "- Nhận biết và nêu được một số lĩnh vực hoặc công  việc cụ thể mà trí tuệ nhân tạo (AI) có thể hỗ trợ con người, chẳng hạn như  nông nghiệp, y tế, giao thông, ... Ví dụ AI giúp phát hiện sâu bệnh qua hình ảnh,  dự đoán thời tiết, điều khiển máy móc thu hoạch tự động."
+  },
+  {
+    "id": "4.A1.2",
+    "yeu_cau_can_dat": "- Hiểu và giải thích được rằng trí tuệ nhân tạo  (AI) được tạo ra để hỗ trợ con người học tập và làm việc hiệu quả hơn, giúp  tra cứu thông tin, gợi ý ý tưởng, sửa lỗi hoặc minh họa nội dung, nhưng không  thể thay thế tư duy, cảm xúc và sự sáng tạo của con người.  - Nêu được ví dụ cụ thể về việc AI hỗ trợ trong học  tập (ví dụ: AI giúp giải thích bài toán, sửa lỗi chính tả, gợi ý cách viết đoạn  văn), và giải thích được vì sao người học vẫn cần tự suy nghĩ, kiểm tra và hiểu  bài thay vì chỉ chép kết quả do AI đưa ra."
+  },
+  {
+    "id": "4.A2.1",
+    "yeu_cau_can_dat": "- Biết được rằng trí tuệ nhân tạo (AI) được con  người tạo ra để hỗ trợ các hoạt động trong đời sống xã hội, giúp giải quyết vấn  đề, tiết kiệm thời gian và nâng cao chất lượng cuộc sống."
+  },
+  {
+    "id": "4.A2.2",
+    "yeu_cau_can_dat": "- Nhận biết và nêu được các đối tượng trong xã hội  mà trí tuệ nhân tạo (AI) có thể hỗ trợ, bao gồm: người lao động, người yếu thế,  ..."
+  },
+  {
+    "id": "4.A3.1",
+    "yeu_cau_can_dat": "- Biết được rằng việc quyết định có sử dụng AI hay  không phụ thuộc vào mục đích, nhu cầu và sự an toàn của con người. Nếu AI  mang lại lợi ích, giúp tiết kiệm thời gian, tăng hiệu quả hoặc đảm bảo an  toàn, con người có thể lựa chọn sử dụng. Nếu AI gây rủi ro, xâm phạm quyền  riêng tư, hoặc ảnh hưởng đến giá trị đạo đức, con người có quyền từ chối hoặc  dừng sử dụng."
+  },
+  {
+    "id": "4.B2.1",
+    "yeu_cau_can_dat": "- Biết được rằng việc chia sẻ thông tin cá nhân (như  họ tên, số điện thoại, địa chỉ, mật khẩu, ảnh riêng tư, ...) cho AI có thể  khiến thông tin đó bị người khác biết hoặc bị lợi dụng.  - Nêu được ví dụ về một số loại thông tin cá nhân  cần được giữ bí mật và không chia sẻ cho AI để đảm bảo an toàn và sử dụng AI  có trách nhiệm."
+  },
+  {
+    "id": "4.C2.1",
+    "yeu_cau_can_dat": "- Trình bày được các ứng dụng của AI trong học tập  và đời sống, đặc biệt là các ứng dụng gần gũi với bối cảnh Việt Nam như: AI  trong nông nghiệp, giáo dục, dự báo lũ, dịch ngôn ngữ dân tộc, ..."
+  },
+  {
+    "id": "4.C5.1",
+    "yeu_cau_can_dat": "- Làm quen các công cụ trải nghiệm AI trực quan dựa  trên học máy có giám sát, như: Teachable Machine hoặc các extension AI (ví dụ:  “ML for Kids” tích hợp trong Scratch)."
+  },
+  {
+    "id": "4.D1.1",
+    "yeu_cau_can_dat": "- Nêu được ví dụ cụ thể, đơn giản về các vấn đề  giải quyết bằng AI, ưu tiên các vấn đề gần gũi với bối cảnh Việt Nam như: AI  trong nông nghiệp, giáo dục, dự báo lũ, dịch ngôn ngữ dân tộc thiểu số, ...  - Nêu được ví dụ ý tưởng ban đầu về cách AI có thể  học hoặc giúp giải quyết vấn đề đó."
+  },
+  {
+    "id": "4.D2.1",
+    "yeu_cau_can_dat": "- Trình bày được rằng con người cần liên tục đánh  giá và nâng cấp sản phẩm để hệ thống AI cho ra kết quả tốt hơn."
+  },
+  {
+    "id": "5.A1.1",
+    "yeu_cau_can_dat": "- Nhận biết và mô tả được rằng AI có thể thực hiện  một số công việc thay con người, đặc biệt là những việc lặp đi lặp lại, nguy  hiểm hoặc đòi hỏi tính chính xác cao, như: robot lắp ráp sản phẩm trong nhà  máy; AI kiểm tra lỗi trong sản xuất; xe tự lái chở hàng hóa.  - Biết được rằng dù AI có thể làm việc nhanh và  chính xác hơn con người, nhưng AI không hiểu được hậu quả hay đạo đức của  hành động. Vì vậy, con người vẫn là người chịu trách nhiệm cuối cùng về mọi quyết  định hoặc kết quả do AI tạo ra.  - Nêu được ví dụ cụ thể: nếu AI chẩn đoán nhầm bệnh,  bác sĩ cần kiểm tra lại và chịu trách nhiệm điều chỉnh; nếu xe tự lái gây tai  nạn, kỹ sư hoặc người điều khiển phải chịu trách nhiệm."
+  },
+  {
+    "id": "5.A2.1",
+    "yeu_cau_can_dat": "- Hiểu được rằng mục đích chính của AI là hỗ trợ  con người, chứ không thay thế vai trò, tư duy, cảm xúc và trách nhiệm của con  người trong xã hội.  - Biết được rằng dù AI làm được nhiều việc, nhưng  chỉ con người mới có khả năng suy nghĩ sáng tạo, hiểu cảm xúc và đưa ra quyết  định đạo đức - vì vậy, con người phải luôn kiểm soát, định hướng và chịu  trách nhiệm về cách AI được sử dụng."
+  },
+  {
+    "id": "5.A2.2",
+    "yeu_cau_can_dat": "- Nhận biết và giải thích được rằng AI được con  người tạo ra nhằm phục vụ lợi ích chung của xã hội, giúp cải thiện chất lượng  cuộc sống, giải quyết các vấn đề phức tạp và hỗ trợ con người trong nhiều  lĩnh vực khác nhau.  - Nêu được ví dụ cụ thể về việc AI mang lại lợi  ích cho cộng đồng: y tế, giáo dục, môi trường."
+  },
+  {
+    "id": "5.A3.1",
+    "yeu_cau_can_dat": "- Nhận biết và giải thích được rằng AI đang ngày  càng trở nên phổ biến trong cuộc sống, vì vậy mọi người - dù là trẻ em, người  lớn hay người cao tuổi - đều cần hiểu và biết cách sử dụng AI để phục vụ cuộc  sống, học tập và công việc một cách an toàn, hiệu quả.  - Biết được rằng việc sử dụng AI phải phù hợp với  nhu cầu, khả năng và mục đích của từng người, tránh lạm dụng hoặc sử dụng  không an toàn (ví dụ: chia sẻ thông tin cá nhân, tin tưởng tuyệt đối vào AI)."
+  },
+  {
+    "id": "5.B1.1",
+    "yeu_cau_can_dat": "- Biết được một số ví dụ về sự công bằng hoặc  không công bằng trong một số tình huống đơn giản, trong đời sống và khi AI phục  vụ con người.  - Hiểu được rằng AI cần phục vụ con người một  cách công bằng, không phân biệt giới tính, vùng miền, điều kiện kinh tế hay  hoàn cảnh khác nhau."
+  },
+  {
+    "id": "5.B2.1",
+    "yeu_cau_can_dat": "- Nêu được một số cách giúp AI hoạt động công bằng  hơn, chẳng hạn như sử dụng dữ liệu đa dạng, tránh định kiến hoặc kiểm tra lại  kết quả do AI tạo ra."
+  },
+  {
+    "id": "5.B3.1",
+    "yeu_cau_can_dat": "- Giải thích được vì sao con người cần hiểu lý do  AI đưa ra quyết định, nhằm đảm bảo tính minh bạch và đáng tin cậy khi sử dụng  AI."
+  },
+  {
+    "id": "5.C4.1",
+    "yeu_cau_can_dat": "- Sử dụng được cấu trúc nếu ... thì... trong lập  trình AI đơn giản."
+  },
+  {
+    "id": "5.C4.2",
+    "yeu_cau_can_dat": "- Sử dụng được công cụ trải nghiệm AI trực quan dựa  trên học máy có giám sát như: Scratch, Teachabe Machine, ... Trong trường hợp  bị hạn chế vì thiếu thiết bị hoặc điện năng, có thể mô phỏng thủ công cách AI  phân loại đồ vật."
+  },
+  {
+    "id": "5.D1.1",
+    "yeu_cau_can_dat": "- Mô tả được ở mức độ đơn giản về các bước cơ bản  trong quá trình huấn luyện mô hình AI: xác định vấn đề, thu thập dữ liệu, dạy  máy học, kiểm tra và đánh giá kết quả."
+  },
+  {
+    "id": "5.D2.1",
+    "yeu_cau_can_dat": "- Giải thích được bằng ví dụ rằng hệ thống AI có  thể được cải tiến và hoạt động tốt hơn khi dữ liệu được bổ sung và cập nhật  thường xuyên."
+  },
+  {
+    "id": "6.A1.1",
+    "yeu_cau_can_dat": "- Nhận biết và giải thích được rằng AI không tự  sinh ra hoặc hoạt động một cách độc lập, mà được con người tạo ra, lập trình  và điều khiển để thực hiện những nhiệm vụ cụ thể.  - Nêu được một số ví dụ quen thuộc về các công cụ  AI mà học sinh có thể gặp trong đời sống hằng ngày, chẳng hạn như: Trợ lý ảo  — hiểu và trả lời câu hỏi do con người lập trình sẵn. Robot hút bụi, xe tự  lái - di chuyển và tránh vật cản nhờ các cảm biến được thiết kế bởi kỹ sư."
+  },
+  {
+    "id": "6.A1.2",
+    "yeu_cau_can_dat": "- Trình bày được AI hoạt động theo lập trình của  con người và chỉ là công cụ hỗ trợ, còn người dùng là người quyết định cuối  cùng."
+  },
+  {
+    "id": "6.A3.1",
+    "yeu_cau_can_dat": "- Nêu được ví dụ cụ thể về các tình huống ra quyết  định có sự hỗ trợ của AI, chẳng hạn như: trong y tế: AI gợi ý chẩn đoán bệnh,  bác sĩ xem xét và quyết định phương án điều trị. Trong giao thông: AI đề xuất  đường đi nhanh hơn, người lái xe cân nhắc trước khi chọn lộ trình."
+  },
+  {
+    "id": "6.A3.2",
+    "yeu_cau_can_dat": "- Nhận biết và giải thích được rằng AI có thể  giúp con người học hỏi, rèn luyện kỹ năng và mở rộng hiểu biết, nếu con người  biết sử dụng AI đúng cách và có mục đích rõ ràng."
+  },
+  {
+    "id": "6.A3.3",
+    "yeu_cau_can_dat": "- Nhận biết và giải thích được rằng dữ liệu cá  nhân (như hình ảnh, giọng nói, tên, địa chỉ, thông tin học tập, thói quen sử  dụng mạng) là tài sản của mỗi người, và chỉ chủ sở hữu mới có quyền quyết định  chia sẻ hoặc cho phép sử dụng những dữ liệu đó.  - Hiểu được khái niệm cơ bản về quyền riêng tư,  nghĩa là quyền được bảo vệ thông tin cá nhân và cuộc sống riêng, không bị người  khác hoặc hệ thống AI thu thập, sử dụng hoặc chia sẻ trái phép."
+  },
+  {
+    "id": "6.A3.4",
+    "yeu_cau_can_dat": "- Hiểu và giải thích được rằng dữ liệu cá nhân  (như tên, hình ảnh, giọng nói, địa chỉ, kết quả học tập, thói quen sử dụng mạng...)  là tài sản riêng của mỗi người, và nếu bị sử dụng sai mục đích, có thể gây ảnh  hưởng xấu đến an toàn, danh tiếng và cuộc sống.  - Giải thích được rằng quyền riêng tư là quyền được  giữ bí mật thông tin cá nhân, và việc bảo vệ quyền này giúp con người an  toàn, được tôn trọng và tự do trong môi trường số."
+  },
+  {
+    "id": "6.B1.1",
+    "yeu_cau_can_dat": "- Nhận biết và phân tích được mặt tích cực và hạn  chế của một số tính năng AI cụ thể (ví dụ: AI thu thập dữ liệu giúp gợi ý  chính xác hơn nhưng có thể ảnh hưởng đến quyền riêng tư)."
+  },
+  {
+    "id": "6.B2.1",
+    "yeu_cau_can_dat": "- Nêu được một số câu hỏi cơ bản để kiểm tra tính  an toàn và minh bạch của ứng dụng AI (như “Công cụ này có an toàn không?”,  “Có lấy thông tin cá nhân không?”, “Có thể tắt được không?”) và áp dụng các  câu hỏi đó để nhận xét đơn giản về mức độ an toàn, phù hợp của một số công cụ  AI."
+  },
+  {
+    "id": "6.C1.1",
+    "yeu_cau_can_dat": "- Giải thích được hai thành phần chính để “dạy”  cho AI là Dữ liệu (sách vở, hình ảnh) và Thuật toán (phương pháp học).  - Mô tả được ví dụ cơ bản về một số bước hoạt động  chính của công cụ AI."
+  },
+  {
+    "id": "6.C1.2",
+    "yeu_cau_can_dat": "- Nêu được một ví dụ về tác động tích cực (mặt tốt)  và một ví dụ về tác động tiêu cực (mặt xấu) của AI đối với cuộc sống của em hoặc  gia đình."
+  },
+  {
+    "id": "6.C2.1",
+    "yeu_cau_can_dat": "- Trình bày được ví dụ về một số công cụ/tính  năng ứng dụng AI và một số công cụ/tính năng không ứng dụng AI gần gũi trong  cuộc sống và bối cảnh Việt Nam như: AI trong nông nghiệp, giáo dục, dự báo  lũ, dịch ngôn ngữ dân tộc...  - Kể được tên một số công cụ AI và mô tả được chức  năng chính của chúng."
+  },
+  {
+    "id": "6.C3.1",
+    "yeu_cau_can_dat": "- Kể được tên một số công nghệ AI đơn giản (ví dụ:  AI nhận dạng hình ảnh, âm thanh, ...)"
+  },
+  {
+    "id": "6.D1.1",
+    "yeu_cau_can_dat": "- Trình bày được ý kiến cá nhân về việc nên hay  không nên sử dụng AI trong một số tình huống thực tế cụ thể và giải thích được  lý do lựa chọn bằng cách nêu lợi ích hoặc tác hại tương ứng."
+  },
+  {
+    "id": "6.D2.1",
+    "yeu_cau_can_dat": "- Nêu được một số tình huống hoặc công việc mà  con người phù hợp hơn AI.  - Trình bày được một số tình huống không nên sử dụng  AI, ví dụ khi có cách khác đơn giản, an toàn hơn hoặc khi việc dùng AI có thể  khiến con người lười suy nghĩ."
+  },
+  {
+    "id": "7.A1.1",
+    "yeu_cau_can_dat": "- Giải thích được lý do vì sao con người cần giữ  quyền ra quyết định, chẳng hạn như: Đảm bảo công bằng: con người có thể xem  xét hoàn cảnh và cảm xúc mà AI không hiểu được; đảm bảo an toàn: con người có  thể ngăn chặn các hành động sai lệch hoặc nguy hiểm do AI gây ra; bảo vệ quyền  lợi con người: không để AI xâm phạm quyền riêng tư, tự do hoặc phẩm giá cá  nhân."
+  },
+  {
+    "id": "7.A1.2",
+    "yeu_cau_can_dat": "- Nêu được hậu quả xảy ra khi không có sự xác thực  của con người về độ chính xác của kết quả mà AI đưa ra trong một số trường hợp  thực tế."
+  },
+  {
+    "id": "7.A2.1",
+    "yeu_cau_can_dat": "- Phân tích được các tác hại có thể xảy ra nếu  con người sử dụng AI để ra quyết định cuối cùng trong số tình huống thực tế."
+  },
+  {
+    "id": "7.A2.2",
+    "yeu_cau_can_dat": "- Nêu được các hậu quả có thể xảy ra nếu không có  các quy định pháp lý nhằm ngăn chặn việc thiết kế và sản xuất các công cụ AI  có hại trong một số tình huống thực tế."
+  },
+  {
+    "id": "7.A3.1",
+    "yeu_cau_can_dat": "- Biết về xung đột giữa quyền tự chủ của con người  và quyền tự chủ của AI, chỉ ra được các tình huống trong đó có thể cần đến một  mức độ nhất định quyền tự chủ của AI, ví dụ: Kiểm tra chính tả tự động và tự  động sửa lỗi khi con người soạn thảo báo cáo."
+  },
+  {
+    "id": "7.A3.2",
+    "yeu_cau_can_dat": "- Hiểu được rằng quyền tự chủ của con người phải  được bảo vệ khi sử dụng AI để đưa ra các quyết định quan trọng và mức độ tự  chủ của AI cần được đánh giá dựa trên các nhu cầu và yếu tố bối cảnh cụ thể."
+  },
+  {
+    "id": "7.B2.1",
+    "yeu_cau_can_dat": "- Nêu được một số tiêu chí đơn giản (dựa trên các  nguyên tắc đạo đức) để đánh giá mức độ phù hợp, an toàn của một ứng dụng AI.  - Trình bày được ví dụ về các hành động cụ thể nhằm  góp phần xây dựng môi trường AI có đạo đức (như báo cáo lỗi, không sử dụng ứng  dụng độc hại, yêu cầu sự minh bạch)."
+  },
+  {
+    "id": "7.B3.1",
+    "yeu_cau_can_dat": "- Thể hiện được thái độ và cam kết cá nhân trong  việc sử dụng AI có trách nhiệm thông qua bài viết, phát biểu hoặc sản phẩm học  tập cụ thể."
+  },
+  {
+    "id": "7.C4.1",
+    "yeu_cau_can_dat": "- Phân tích được các vấn đề đạo đức có thể nảy  sinh từ dữ liệu huấn luyện AI (ví dụ: dữ liệu thiếu đa dạng dẫn đến phân biệt  đối xử, dữ liệu riêng tư bị xâm phạm).  - Phân tích được tầm quan trọng của việc sử dụng  bộ dữ liệu “sạch” và “công bằng” để tạo ra các công cụ AI có đạo đức."
+  },
+  {
+    "id": "7.C5.1",
+    "yeu_cau_can_dat": "- Nêu được ví dụ về quá trình huấn luyện AI một  cách đơn giản.  - Trình bày và phân biệt được ba phương pháp học  máy cơ bản (học có giám sát, học không giám sát, học tăng cường). Nêu được một  số ứng dụng AI sử dụng các phương pháp học máy đó."
+  },
+  {
+    "id": "7.D1.1",
+    "yeu_cau_can_dat": "- Nêu được ví dụ cụ thể về một vấn đề trong trường  học hoặc cộng đồng có thể được giải quyết hoặc cải thiện bằng AI, và mô tả được  phạm vi của vấn đề đó.  - Nêu được ví dụ và phân tích được tính khả thi của  ý tưởng dự án AI bằng cách trả lời các câu hỏi như: dữ liệu có dễ thu thập  không, có rủi ro đạo đức hay không, mức độ phức tạp, chi phí có phù hợp hay  không..."
+  },
+  {
+    "id": "7.D2.1",
+    "yeu_cau_can_dat": "- Lập được kế hoạch cho một dự án sáng tạo có sử  dụng AI theo nhóm nhỏ và thực hành tạo sản phẩm đơn giản theo kế hoạch đã xây  dựng."
+  },
+  {
+    "id": "8.A1.1",
+    "yeu_cau_can_dat": "- Nêu được một số lĩnh vực mà AI không nên thay  thế con người, chẳng hạn như:  + Giáo dục: giáo viên hiểu tâm lý học sinh, biết  khích lệ, hướng dẫn và dạy đạo đức.  + Y tế: bác sĩ không chỉ chữa bệnh mà còn động  viên, lắng nghe bệnh nhân.  + Nghệ thuật: nghệ sĩ thể hiện cảm xúc và ý tưởng  riêng mà AI không thể cảm nhận, ..."
+  },
+  {
+    "id": "8.A1.2",
+    "yeu_cau_can_dat": "- Nhận biết được về những rủi ro của việc lạm dụng  các công cụ AI sáng tạo (AI tạo văn bản, hình ảnh), liên hệ đến nguy cơ làm  suy giảm tư duy phản biện và kỹ năng sáng tạo của con người."
+  },
+  {
+    "id": "8.A2.1",
+    "yeu_cau_can_dat": "- Nhận biết và giải thích được rằng một số hệ thống  hoặc dịch vụ sử dụng AI có thể thu thập, phân tích và sử dụng dữ liệu cá nhân  của người dùng (như vị trí, thói quen, hình ảnh, giọng nói, sở thích...) để  kiểm soát hành vi, gây ảnh hưởng hoặc thao túng quyết định của con người.  - Hiểu được khái niệm “lạm dụng AI để kiểm soát  người dùng”, nghĩa là việc sử dụng AI không minh bạch hoặc sai mục đích, khiến  người dùng: bị theo dõi mà không biết, bị đề xuất thông tin, quảng cáo hoặc nội  dung một chiều, bị thao túng suy nghĩ hoặc hành động, bị mất quyền kiểm soát  dữ liệu cá nhân."
+  },
+  {
+    "id": "8.A3.1",
+    "yeu_cau_can_dat": "- Phân biệt được vai trò của người dùng và người  phát triển khi tương tác với AI."
+  },
+  {
+    "id": "8.A3.2",
+    "yeu_cau_can_dat": "- Hiểu và giải thích được rằng những người sáng tạo  ra công cụ AI, nhà cung cấp công cụ AI hoặc người sử dụng công cụ AI phải chịu  trách nhiệm pháp lý đối với các hậu quả mà hệ thống hoặc công cụ AI có thể  gây ra."
+  },
+  {
+    "id": "8.A3.3",
+    "yeu_cau_can_dat": "- Hiểu rõ trách nhiệm giải trình của con người  khi học cách tạo hoặc thiết kế AI."
+  },
+  {
+    "id": "8.B1.1",
+    "yeu_cau_can_dat": "- Nêu được một số rủi ro khi sử dụng AI trong một  số trường hợp cụ thể như nhận dạng cảm xúc có thể xâm phạm quyền riêng tư,  đưa ra kết luận sai.  - Phân loại được các loại rủi ro an toàn khác  nhau của AI (ví dụ: rủi ro về dữ liệu, rủi ro về thuật toán thiên vị, rủi ro  bị lừa đảo)."
+  },
+  {
+    "id": "8.B2.1",
+    "yeu_cau_can_dat": "- Nêu được hành vi tự giác trong việc bảo vệ dữ  liệu cá nhân và tôn trọng bản quyền trong các dự án học tập có sử dụng AI.  - Đề xuất được một vài cách đơn giản để phòng  tránh hoặc giảm thiểu rủi ro khi sử dụng và phát triển AI."
+  },
+  {
+    "id": "8.B3.1",
+    "yeu_cau_can_dat": "- Nêu được các vấn đề đạo đức cần lưu ý đối với  việc phát triển AI (bảo mật thông tin, không cung cấp thông tin sai lệch,  không xúc phạm)."
+  },
+  {
+    "id": "8.C1.1",
+    "yeu_cau_can_dat": "- Trình bày được cách AI thực hiện một số chức  năng cơ bản như “đọc”, “nghe”, “nhìn” và liên hệ phân tích được một số công  nghệ/kỹ thuật đảm nhiệm các chức năng đó."
+  },
+  {
+    "id": "8.C5.1",
+    "yeu_cau_can_dat": "- Nêu được cách AI nhận diện cảm xúc dựa vào các  đặc điểm, chẳng hạn:  + Nét mặt  + Từ khóa trong văn bản và lời nói  + Ngữ điệu của lời nói  + Cử chỉ (như gật đầu, lắc đầu, ...)"
+  },
+  {
+    "id": "8.D1.1",
+    "yeu_cau_can_dat": "- Xác định được một vấn đề thực tế có thể giải  quyết bằng AI và lập được kế hoạch sơ bộ cho dự án tương ứng."
+  },
+  {
+    "id": "8.D2.1",
+    "yeu_cau_can_dat": "- Trình bày được ví dụ về một kịch bản hội thoại  cho một tình huống cụ thể ứng dụng AI (như chatbot hoặc trợ lý ảo).  - Mô tả được một số đặc điểm cơ bản của một trải  nghiệm người dùng (UX) tốt khi tương tác với AI.  - Lập được kế hoạch và triển khai thực hiện làm  việc nhóm để phát triển một sản phẩm AI đơn giản (như chatbot, mô hình nhận dạng)  bằng các công cụ có sẵn."
+  },
+  {
+    "id": "9.A1.1",
+    "yeu_cau_can_dat": "- Hình thành nhận thức và phát triển quan điểm phản  biện về những thách thức mà xã hội đang đối mặt, chẳng hạn như: Ưu tiên tăng  tốc đổi mới AI trong khi hy sinh sự an toàn của người dùng."
+  },
+  {
+    "id": "9.A2.1",
+    "yeu_cau_can_dat": "- Nêu được các dẫn chứng để giải thích được tại  sao AI lại có tác động lớn đến xã hội."
+  },
+  {
+    "id": "9.A2.2",
+    "yeu_cau_can_dat": "- Giải thích được các vấn đề “thiên vị”, “thành  kiến” mà AI có thể gây ra đối với xã hội; cũng như tác động của AI đối với  các mối quan hệ xã hội, chuẩn mực và cấu trúc xã hội."
+  },
+  {
+    "id": "9.A3.1",
+    "yeu_cau_can_dat": "- Hiểu được rằng trong thế giới có AI, con người  cần:  + Biết học cách học - rèn luyện khả năng tự học,  học suốt đời.  + Phát triển tư duy phản biện - biết phân tích,  đánh giá thông tin do AI cung cấp.  + Giữ vững tính sáng tạo và cảm xúc con người -  làm những việc AI không thể làm.  + Nâng cao kỹ năng hợp tác và giao tiếp - làm việc  hiệu quả với con người và AI.  - Thực hành xác định mục tiêu học tập cá nhân  trong thế giới có AI, chẳng hạn như: học cách sử dụng AI để tìm kiếm và tóm tắt  thông tin, sử dụng AI để rèn luyện kỹ năng viết, đọc, vẽ, tư duy logic, luyện  tập giao tiếp hoặc học ngôn ngữ mới với công cụ AI, tự đặt mục tiêu phát triển  kỹ năng mềm mà AI không thay thế được (đồng cảm, sáng tạo, lãnh đạo...)."
+  },
+  {
+    "id": "9.A3.2",
+    "yeu_cau_can_dat": "- Nêu được cách sử dụng AI như là công cụ giúp thể  hiện bản thân và theo đuổi đam mê."
+  },
+  {
+    "id": "9.A3.3",
+    "yeu_cau_can_dat": "- Phân tích được những thay đổi mà AI có thể mang  lại cho các ngành nghề trong tương lai. Liệt kê được những kỹ năng quan trọng  cần trang bị để sống và làm việc hiệu quả cùng với AI."
+  },
+  {
+    "id": "9.B2.1",
+    "yeu_cau_can_dat": "- Trình bày được vai trò của người dùng trong kiểm  soát và chịu trách nhiệm đối với kết quả cuối cùng do AI tạo ra.  - Nêu được vai trò của cá nhân và cộng đồng trong  việc giám sát, phản hồi và đề xuất giải pháp để sử dụng AI một cách an toàn,  công bằng và hợp lý."
+  },
+  {
+    "id": "9.B3.1",
+    "yeu_cau_can_dat": "- Giải thích được tầm quan trọng của việc huấn  luyện AI theo hướng không phân biệt đối xử và tôn trọng sự đa dạng.  - Nêu và giải thích được một số cách thu thập dữ  liệu bảo đảm công bằng, không bỏ sót hay thiên vị các nhóm người khác nhau."
+  },
+  {
+    "id": "9.C2.1",
+    "yeu_cau_can_dat": "- Đề xuất được những ý tưởng mới, sáng tạo để giải  quyết một vấn đề bằng AI.  - Vận dụng được kiến thức đã học để tạo ra một  công cụ AI đơn giản (ví dụ: một chatbot, một mô hình nhận dạng hình ảnh) dựa  trên các công cụ hoặc nền tảng có sẵn. Ưu tiên việc sử dụng các công cụ mở, dễ  dùng như Teachable Machine, QuickDraw, Scratch AI, CoSpaces, ..."
+  },
+  {
+    "id": "9.C3.1",
+    "yeu_cau_can_dat": "- Thực hiện được việc cải thiện bộ dữ liệu (thêm,  xóa, sửa dữ liệu) để nâng cao chất lượng của sản phẩm AI."
+  },
+  {
+    "id": "9.D1.1",
+    "yeu_cau_can_dat": "- Trình bày được vai trò của con người là đồng  sáng tạo và người dẫn dắt trong việc thiết kế, vận hành và phát triển các hệ  thống, công cụ AI."
+  },
+  {
+    "id": "9.D2.1",
+    "yeu_cau_can_dat": "- Thiết kế và thực hiện được các kiểm tra đơn giản  để đánh giá sản phẩm AI, phân tích kết quả và chủ động thử nghiệm một số cách  cải tiến đơn giản, phù hợp nhằm nâng cao chất lượng sản phẩm."
+  },
+  {
+    "id": "10.A1.1",
+    "yeu_cau_can_dat": "- Thực hành xác định được vai trò của con người  trong sử dụng, vận hành, tùy chỉnh một hệ thống AI cụ thể."
+  },
+  {
+    "id": "10.A1.2",
+    "yeu_cau_can_dat": "- Giải thích được tại sao việc con người kiểm  soát AI là quan trọng, thông qua việc liên hệ đến các giá trị như an toàn,  công bằng và quyền lợi con người."
+  },
+  {
+    "id": "10.A2.1",
+    "yeu_cau_can_dat": "- Thực hành phân tích các rủi ro đối với con người,  xã hội của một sản phẩm AI có thể đem lại và nêu các biện pháp hạn chế các rủi  ro đó thông qua một dự án sáng tạo AI."
+  },
+  {
+    "id": "10.A2.2",
+    "yeu_cau_can_dat": "- Nêu được các rủi ro đối với con người, xã hội  mà một số ứng dụng AI cụ thể có thể đem lại."
+  },
+  {
+    "id": "10.A3.1",
+    "yeu_cau_can_dat": "- Kể tên được một vài quy định hoặc luật lệ (ở mức  độ khái niệm, ví dụ: luật an ninh mạng, luật bảo vệ dữ liệu) có chức năng bảo  vệ người dùng trong không gian số."
+  },
+  {
+    "id": "10.B2.1",
+    "yeu_cau_can_dat": "- Nêu được ví dụ về các hành vi hoặc sự cố do AI  gây ra như vi phạm quy định của nhà trường hoặc các văn bản pháp luật liên  quan đến sử dụng công nghệ thông tin."
+  },
+  {
+    "id": "10.B3.1",
+    "yeu_cau_can_dat": "- Trình bày được ví dụ minh họa một số vấn đề đạo  đức có thể phát sinh trong quá trình thiết kế và vận hành AI (như thiên vị dữ  liệu, vi phạm quyền riêng tư hoặc thiếu minh bạch)."
+  },
+  {
+    "id": "10.C2.1",
+    "yeu_cau_can_dat": "- Xác định các vấn đề thực tế có thể ứng dụng AI  để thực hiện. Ưu tiên các vấn đề gần gũi, cần thiết trong bối cảnh Việt Nam,  chẳng hạn: sản xuất nông nghiệp, các vấn đề liên quan đến các cộng đồng thiểu  số, ...  - Xác định được các yêu cầu cần có đối với việc ứng  dụng AI thực hiện nhiệm vụ cụ thể.  - Liệt kê được tên các ứng dụng AI theo các tính  năng của hệ thống."
+  },
+  {
+    "id": "10.C2.2",
+    "yeu_cau_can_dat": "- Nêu được ví dụ một số trường hợp sử dụng AI hỗ  trợ quá trình học tập."
+  },
+  {
+    "id": "10.C3.1",
+    "yeu_cau_can_dat": "- Mô tả được các yêu cầu để đưa ra prompt phù hợp  với mục tiêu cụ thể."
+  },
+  {
+    "id": "10.C3.2",
+    "yeu_cau_can_dat": "- Trình bày được ví dụ mô tả một số công nghệ để thiết kế và tạo AI."
+  },
+  {
+    "id": "10.C4.1",
+    "yeu_cau_can_dat": "- Phân tích được sự ảnh hưởng của chất lượng dữ  liệu đến chất lượng AI.  - Phân tích được các dạng dữ liệu được sử dụng để  huấn luyện AI."
+  },
+  {
+    "id": "10.D1.1",
+    "yeu_cau_can_dat": "- Nêu được ví dụ cụ thể, xác định nhiệm vụ hoặc mục  tiêu cụ thể mà một hệ thống AI cần thực hiện, nêu được mối liên hệ giữa mục tiêu  đó với các thành phần chính của hệ thống."
+  },
+  {
+    "id": "10.D2.1",
+    "yeu_cau_can_dat": "- Mô tả được các thành phần cơ bản của hệ thống  AI (dữ liệu, mô hình, thuật toán, đầu ra, phản hồi) phù hợp với nhiệm vụ cụ  thể.  - Nêu được ví dụ về một số vấn đề phát sinh trong  quá trình vận hành hoặc tối ưu hóa AI và trình bày được ý nghĩa của việc khắc  phục các vấn đề đó."
+  },
+  {
+    "id": "11.A1.1",
+    "yeu_cau_can_dat": "- Thực hành xây dựng quy trình sử dụng một sản phẩm  AI cụ thể một cách thích hợp"
+  },
+  {
+    "id": "11.A1.2",
+    "yeu_cau_can_dat": "- Thực hành phân tích các trường hợp thực tế để  thấy được tầm quan trọng của việc sử dụng AI để nâng cao năng lực của con người  mà vẫn đảm bảo sự kiểm soát của con người."
+  },
+  {
+    "id": "11.A2.1",
+    "yeu_cau_can_dat": "- Nêu được ví dụ về một số ứng dụng AI có tác động  tích cực và mang lại lợi ích xã hội lâu dài, chẳng hạn như: AI trong nông  nghiệp, AI trong y tế, ...  - Phân tích được các yếu tố thể hiện tính bền vững  và công bằng của hệ thống AI đó, ví dụ:  + Bền vững: sử dụng năng lượng hiệu quả, góp phần  bảo vệ môi trường, duy trì lâu dài mà không gây hại đến con người hay thiên  nhiên.  + Công bằng: đảm bảo mọi người đều được hưởng lợi  từ công nghệ, không phân biệt giới tính, địa vị, vùng miền hay điều kiện kinh  tế."
+  },
+  {
+    "id": "11.A3.1",
+    "yeu_cau_can_dat": "- Trình bày được các quyền cơ bản của người dùng  dữ liệu (quyền được biết, quyền được đồng ý, quyền yêu cầu xóa dữ liệu...)  - Thực hành phân tích, đánh giá mức độ đảm bảo  các quyền cơ bản của người dùng đối với một số sản phẩm AI thông qua một dự  án sáng tạo AI."
+  },
+  {
+    "id": "11.B2.1",
+    "yeu_cau_can_dat": "- Nhận biết và phân loại được các loại rủi ro hoặc  sự cố do AI gây ra có thể vi phạm quy định của nhà trường hoặc các văn bản  pháp luật liên quan."
+  },
+  {
+    "id": "11.B3.1",
+    "yeu_cau_can_dat": "- Xác định và sơ đồ hóa được các vấn đề đạo đức  có thể phát sinh trong từng bước thiết kế và vận hành AI."
+  },
+  {
+    "id": "11.C2.1",
+    "yeu_cau_can_dat": "- Trình bày được cách AI hỗ trợ quá trình học tập  và thiết kế các công cụ hỗ trợ.  - Trình bày các tính năng AI mong muốn nhằm hỗ trợ  hoạt động học tập."
+  },
+  {
+    "id": "11.C3.1",
+    "yeu_cau_can_dat": "- Xác định các prompt nâng cao từ các yêu cầu cụ  thể."
+  },
+  {
+    "id": "11.C3.2",
+    "yeu_cau_can_dat": "- Mô tả được cách thức vận hành của một số công  nghệ AI.  - Hiểu cách thức các công nghệ vận hành trong hệ  thống AI."
+  },
+  {
+    "id": "11.C3.3",
+    "yeu_cau_can_dat": "- Xác định được một số phương pháp, nhiệm vụ để tùy  chỉnh hệ thống AI."
+  },
+  {
+    "id": "11.C5.1",
+    "yeu_cau_can_dat": "- Trình bày được kiến thức cơ bản về mạng nơ-ron nhân tạo."
+  },
+  {
+    "id": "11.C5.2",
+    "yeu_cau_can_dat": "- Trình bày được kiến thức cơ bản về các thuật  toán phân cụm, phân lớp và một số ý tưởng thực hiện."
+  },
+  {
+    "id": "11.D1.1",
+    "yeu_cau_can_dat": "- Trình bày được cách thức thiết kế và vận hành tổng  thể của một hệ thống AI, thể hiện được mối quan hệ giữa mục tiêu, dữ liệu và  các thành phần trong hệ thống."
+  },
+  {
+    "id": "11.D2.1",
+    "yeu_cau_can_dat": "- Trình bày được cách thức vận hành của công nghệ  trong hệ thống AI, thể hiện được mối liên hệ giữa các thành phần của hệ thống  trong việc thực hiện một nhiệm vụ cụ thể.  - Trình bày được các cách thức giải quyết vấn đề  phát sinh của hệ thống AI nhằm tối ưu hóa hiệu quả hoạt động của hệ thống."
+  },
+  {
+    "id": "12.A1.1",
+    "yeu_cau_can_dat": "- Thực hành phân tích một hệ thống AI nhằm đảm bảo con người có quyền kiểm soát và chịu trách nhiệm đối với tất cả các bước quan trọng trong vòng đời AI thông qua một dự án sáng tạo AI."
+  },
+  {
+    "id": "12.A1.2",
+    "yeu_cau_can_dat": "- Phân tích vai trò của con người và AI trong các bước chính của quá trình ra quyết định, và kiểm tra xem trách nhiệm giải trình của con người đối với các quyết định có tuân thủ các quy định hiện hành tại địa phương hay quốc tế hay không"
+  },
+  {
+    "id": "12.A2.1",
+    "yeu_cau_can_dat": "Hiểu được mục đích của việc xây dựng bộ nguyên tắc cá nhân, đó là để hướng dẫn hành vi khi tham gia vào các hoạt động liên quan đến AI và đảm bảo mọi sản phẩm hoặc ý tưởng AI được phát triển một cách có trách nhiệm và nhân văn. Thực hành soạn thảo một bộ nguyên tắc cá nhân khi làm việc với AI, bao gồm các nội dung cơ bản như: + An toàn: đảm bảo hệ thống AI không gây nguy hiểm cho con người hoặc môi trường. + Công bằng: tránh thiên vị, phân biệt đối xử trong dữ liệu và kết quả AI. + Minh bạch: giải thích được AI hoạt động như thế nào, không che giấu thông tin. + Tôn trọng quyền riêng tư: không sử dụng hoặc chia sẻ dữ liệu cá nhân trái phép. + Trách nhiệm: kiểm tra, đánh giá và chịu trách nhiệm về sản phẩm AI tạo ra. + Lợi ích xã hội: thiết kế AI nhằm phục vụ con người, cộng đồng và môi trường bền vững."
+  },
+  {
+    "id": "12.A3.1",
+    "yeu_cau_can_dat": "Hiểu và phân tích được rằng “trách nhiệm công dân trong xã hội AI” bao gồm: + Sử dụng AI một cách an toàn, trung thực và có đạo đức. + Tôn trọng quyền riêng tư và dữ liệu của người khác. + Không sử dụng AI để lan truyền thông tin sai lệch, gian lận hay gây hại. + Đóng góp vào việc xây dựng môi trường số tích cực, công bằng và nhân văn."
+  },
+  {
+    "id": "12.B1.1",
+    "yeu_cau_can_dat": "- Phân tích được nguyên nhân dẫn đến các vấn đề đạo  đức hoặc sai lệch trong quá trình hoạt động của hệ thống AI."
+  },
+  {
+    "id": "12.B2.1",
+    "yeu_cau_can_dat": "- Đánh giá và xác định được mức độ rủi ro của AI  có thể dẫn đến vi phạm quy định của nhà trường hoặc các quy định pháp luật  liên quan."
+  },
+  {
+    "id": "12.B3.1",
+    "yeu_cau_can_dat": "- Trình bày được quyền và trách nhiệm của người  phát triển, người sử dụng AI, cũng như vai trò của cá nhân trong việc góp ý,  đề xuất xây dựng chính sách và quy định liên quan đến AI."
+  },
+  {
+    "id": "12.C2.1",
+    "yeu_cau_can_dat": "- Tùy chỉnh các yêu cầu hệ thống AI để hỗ trợ các  hoạt động học tập và hoạt động xã hội.  - Phân tích và lựa chọn ý tưởng thiết kế các công  cụ AI để thực hiện các công việc khác nhau."
+  },
+  {
+    "id": "12.C3.1",
+    "yeu_cau_can_dat": "- Tìm hiểu và thử nghiệm các công cụ thiết kế,  phát triển công cụ AI.  - Tìm hiểu và thử nghiệm một số công cụ mã nguồn  mở hoặc miễn phí dùng để thiết kế, huấn luyện và phát triển hệ thống AI, chẳng  hạn như Teachable Machine, ML5.js, TensorFlow.js, hoặc MIT App Inventor, ..."
+  },
+  {
+    "id": "12.C3.2",
+    "yeu_cau_can_dat": "- Phân tích được các yêu cầu của hệ thống AI thử  nghiệm."
+  },
+  {
+    "id": "12.C3.3",
+    "yeu_cau_can_dat": "- Đánh giá khả năng tối ưu hệ thống AI thông qua  cập nhật công nghệ/kỹ thuật mới.  - Phân tích và xác định các nhiệm vụ cần thiết để  tùy chỉnh hệ thống AI.  - Nêu được ví dụ về cách thức đánh giá hiệu suất  của hệ thống AI."
+  },
+  {
+    "id": "12.C4.1",
+    "yeu_cau_can_dat": "- Thu thập và tổ chức dữ liệu đáp ứng yêu cầu của  hệ thống AI thử nghiệm.  - Phân tích và xác định được các nền tảng hoặc bộ  công cụ phát triển AI, cải thiện các bộ dữ liệu đáp ứng quá trình thiết kế,  phát triển AI."
+  },
+  {
+    "id": "12.D1.1",
+    "yeu_cau_can_dat": "- Trình bày được một số nhiệm vụ cụ thể và phân  tích, lựa chọn được các phương án thiết kế và vận hành hệ thống AI phù hợp để  đạt hiệu quả cao trong nhiệm vụ đó."
+  },
+  {
+    "id": "12.D2.1",
+    "yeu_cau_can_dat": "- Trình bày được các vai trò khác nhau trong quá  trình phát triển một sản phẩm AI (như người đề xuất ý tưởng, lập trình, huấn luyện,  kiểm thử) và giải thích được rằng việc tạo ra sản phẩm AI cần có sự hợp tác  giữa nhiều người với chuyên môn khác nhau.  - Phân tích được nguyên nhân của các vấn đề phát  sinh trong hệ thống AI và lựa chọn được cách giải quyết phù hợp để hệ thống  hoạt động ổn định và hiệu quả hơn."
+  }
+]

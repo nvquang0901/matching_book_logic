@@ -1,0 +1,768 @@
+{
+  "SHS LICH SU DIA LI 4 CTST (Ruot ITB 12.3.2025).pdf": {
+    "file": "SHS LICH SU DIA LI 4 CTST (Ruot ITB 12.3.2025).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": null,
+        "lesson": "Bài 1. Làm quen với phương tiện học tập môn Lịch sử và Địa lí",
+        "page_number": 5
+      },
+      {
+        "topic": "CHỦ ĐỀ 1: ĐỊA PHƯƠNG EM (TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG)",
+        "lesson": "Bài 2. Thiên nhiên và con người ở địa phương em",
+        "page_number": 12
+      },
+      {
+        "topic": "CHỦ ĐỀ 1: ĐỊA PHƯƠNG EM (TỈNH, THÀNH PHỐ TRỰC THUỘC TRUNG ƯƠNG)",
+        "lesson": "Bài 3. Lịch sử và văn hoá truyền thống địa phương em",
+        "page_number": 14
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "lesson": "Bài 4. Thiên nhiên vùng Trung du và miền núi Bắc Bộ",
+        "page_number": 15
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "lesson": "Bài 5. Dân cư và hoạt động sản xuất ở vùng Trung du và miền núi Bắc Bộ",
+        "page_number": 20
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "lesson": "Bài 6. Một số nét văn hoá ở vùng Trung du và miền núi Bắc Bộ",
+        "page_number": 23
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: TRUNG DU VÀ MIỀN NÚI BẮC BỘ",
+        "lesson": "Bài 7. Đền Hùng và lễ giỗ Tổ Hùng Vương",
+        "page_number": 27
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: ĐỒNG BẰNG BẮC BỘ",
+        "lesson": "Bài 8. Thiên nhiên vùng Đồng bằng Bắc Bộ",
+        "page_number": 32
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: ĐỒNG BẰNG BẮC BỘ",
+        "lesson": "Bài 9. Dân cư và hoạt động sản xuất ở vùng Đồng bằng Bắc Bộ",
+        "page_number": 37
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: ĐỒNG BẰNG BẮC BỘ",
+        "lesson": "Bài 10. Một số nét văn hoá ở làng quê vùng Đồng bằng Bắc Bộ",
+        "page_number": 41
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: ĐỒNG BẰNG BẮC BỘ",
+        "lesson": "Bài 11. Sông Hồng và văn minh sông Hồng",
+        "page_number": 44
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: ĐỒNG BẰNG BẮC BỘ",
+        "lesson": "Bài 12. Thăng Long – Hà Nội",
+        "page_number": 48
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: ĐỒNG BẰNG BẮC BỘ",
+        "lesson": "Bài 13. Văn Miếu – Quốc Tử Giám",
+        "page_number": 53
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: DUYÊN HẢI MIỀN TRUNG",
+        "lesson": "Bài 14. Thiên nhiên vùng Duyên hải miền Trung",
+        "page_number": 56
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: DUYÊN HẢI MIỀN TRUNG",
+        "lesson": "Bài 15. Dân cư và hoạt động sản xuất ở vùng Duyên hải miền Trung",
+        "page_number": 61
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: DUYÊN HẢI MIỀN TRUNG",
+        "lesson": "Bài 16. Một số nét văn hoá ở vùng Duyên hải miền Trung",
+        "page_number": 66
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: DUYÊN HẢI MIỀN TRUNG",
+        "lesson": "Bài 17. Cố đô Huế",
+        "page_number": 70
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: DUYÊN HẢI MIỀN TRUNG",
+        "lesson": "Bài 18. Phố cổ Hội An",
+        "page_number": 74
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÂY NGUYÊN",
+        "lesson": "Bài 19. Thiên nhiên vùng Tây Nguyên",
+        "page_number": 78
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÂY NGUYÊN",
+        "lesson": "Bài 20. Dân cư và hoạt động sản xuất ở vùng Tây Nguyên",
+        "page_number": 82
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÂY NGUYÊN",
+        "lesson": "Bài 21. Một số nét văn hoá và lịch sử của đồng bào Tây Nguyên",
+        "page_number": 85
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÂY NGUYÊN",
+        "lesson": "Bài 22. Lễ hội Cồng chiêng Tây Nguyên",
+        "page_number": 89
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: NAM BỘ",
+        "lesson": "Bài 23. Thiên nhiên vùng Nam Bộ",
+        "page_number": 92
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: NAM BỘ",
+        "lesson": "Bài 24. Dân cư và hoạt động sản xuất ở vùng Nam Bộ",
+        "page_number": 97
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: NAM BỘ",
+        "lesson": "Bài 25. Một số nét văn hoá và truyền thống cách mạng ở vùng Nam Bộ",
+        "page_number": 101
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: NAM BỘ",
+        "lesson": "Bài 26. Thành phố Hồ Chí Minh",
+        "page_number": 104
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: NAM BỘ",
+        "lesson": "Bài 27. Địa đạo Củ Chi",
+        "page_number": 108
+      }
+    ]
+  },
+  "SHS LICH SU DIA LI 5 CTST (Ruot ITB 18.02.25).pdf": {
+    "file": "SHS LICH SU DIA LI 5 CTST (Ruot ITB 18.02.25).pdf",
+    "toc_page_index": 3,
+    "items": [
+      {
+        "topic": "CHỦ ĐỀ 1: ĐẤT NƯỚC VÀ CON NGƯỜI VIỆT NAM",
+        "lesson": "Bài 1. Vị trí địa lí, lãnh thổ, đơn vị hành chính, Quốc kì, Quốc huy, Quốc ca",
+        "page_number": 5
+      },
+      {
+        "topic": "CHỦ ĐỀ 1: ĐẤT NƯỚC VÀ CON NGƯỜI VIỆT NAM",
+        "lesson": "Bài 2. Thiên nhiên Việt Nam",
+        "page_number": 9
+      },
+      {
+        "topic": "CHỦ ĐỀ 1: ĐẤT NƯỚC VÀ CON NGƯỜI VIỆT NAM",
+        "lesson": "Bài 3. Biển, đảo Việt Nam",
+        "page_number": 14
+      },
+      {
+        "topic": "CHỦ ĐỀ 1: ĐẤT NƯỚC VÀ CON NGƯỜI VIỆT NAM",
+        "lesson": "Bài 4. Dân cư và dân tộc ở Việt Nam",
+        "page_number": 18
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: NHỮNG QUỐC GIA ĐẦU TIÊN TRÊN LÃNH THỔ VIỆT NAM",
+        "lesson": "Bài 5. Nước Văn Lang, Âu Lạc",
+        "page_number": 22
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: NHỮNG QUỐC GIA ĐẦU TIÊN TRÊN LÃNH THỔ VIỆT NAM",
+        "lesson": "Bài 6. Vương quốc Phù Nam",
+        "page_number": 27
+      },
+      {
+        "topic": "CHỦ ĐỀ 2: NHỮNG QUỐC GIA ĐẦU TIÊN TRÊN LÃNH THỔ VIỆT NAM",
+        "lesson": "Bài 7. Vương quốc Chăm-pa",
+        "page_number": 30
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 8. Đấu tranh giành độc lập thời kì Bắc thuộc",
+        "page_number": 33
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 9. Triều Lý và việc định đô ở Thăng Long",
+        "page_number": 36
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 10. Triều Trần và kháng chiến chống Mông – Nguyên",
+        "page_number": 40
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 11. Khởi nghĩa Lam Sơn và Triều Hậu Lê",
+        "page_number": 44
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 12. Triều Nguyễn",
+        "page_number": 48
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 13. Cách mạng tháng Tám năm 1945",
+        "page_number": 51
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 14. Chiến dịch Điện Biên Phủ năm 1954",
+        "page_number": 56
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 15. Chiến dịch Hồ Chí Minh năm 1975",
+        "page_number": 60
+      },
+      {
+        "topic": "CHỦ ĐỀ 3: XÂY DỰNG VÀ BẢO VỆ ĐẤT NƯỚC VIỆT NAM",
+        "lesson": "Bài 16. Đất nước đổi mới",
+        "page_number": 63
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: CÁC NƯỚC LÁNG GIỀNG",
+        "lesson": "Bài 17. Nước Cộng hoà Nhân dân Trung Hoa",
+        "page_number": 67
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: CÁC NƯỚC LÁNG GIỀNG",
+        "lesson": "Bài 18. Nước Cộng hoà Dân chủ Nhân dân Lào",
+        "page_number": 72
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: CÁC NƯỚC LÁNG GIỀNG",
+        "lesson": "Bài 19. Vương quốc Cam-pu-chia",
+        "page_number": 76
+      },
+      {
+        "topic": "CHỦ ĐỀ 4: CÁC NƯỚC LÁNG GIỀNG",
+        "lesson": "Bài 20. Hiệp hội các quốc gia Đông Nam Á (asean)",
+        "page_number": 80
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÌM HIỂU THẾ GIỚI",
+        "lesson": "Bài 21. Các châu lục và đại dương trên thế giới",
+        "page_number": 83
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÌM HIỂU THẾ GIỚI",
+        "lesson": "Bài 22. Dân số và các chủng tộc trên thế giới",
+        "page_number": 89
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÌM HIỂU THẾ GIỚI",
+        "lesson": "Bài 23. Văn minh Ai Cập",
+        "page_number": 92
+      },
+      {
+        "topic": "CHỦ ĐỀ 5: TÌM HIỂU THẾ GIỚI",
+        "lesson": "Bài 24. Văn minh Hy Lạp",
+        "page_number": 95
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: CHUNG TAY XÂY DỰNG THẾ GIỚI",
+        "lesson": "Bài 25. Xây dựng thế giới xanh – sạch – đẹp",
+        "page_number": 99
+      },
+      {
+        "topic": "CHỦ ĐỀ 6: CHUNG TAY XÂY DỰNG THẾ GIỚI",
+        "lesson": "Bài 26. Xây dựng thế giới hoà bình",
+        "page_number": 103
+      }
+    ]
+  },
+  "SHS LICH SU DIA LI 6 CTST (Ruot ITB 28.2.25).pdf": {
+    "file": "SHS LICH SU DIA LI 6 CTST (Ruot ITB 28.2.25).pdf",
+    "toc_page_index": 4,
+    "items": [
+      {
+        "topic": "PHẦN ĐỊA LÍ",
+        "lesson": "BÀI MỞ ĐẦU – TẠI SAO CẦN HỌC ĐỊA LÍ?",
+        "page_number": 111
+      },
+      {
+        "topic": "CHƯƠNG 1. BẢN ĐỒ – PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
+        "lesson": "Bài 1. Hệ thống kinh, vĩ tuyến và toạ độ địa lí",
+        "page_number": 114
+      },
+      {
+        "topic": "CHƯƠNG 1. BẢN ĐỒ – PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
+        "lesson": "Bài 2. Kí hiệu và chú giải trên một số bản đồ thông dụng",
+        "page_number": 117
+      },
+      {
+        "topic": "CHƯƠNG 1. BẢN ĐỒ – PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
+        "lesson": "Bài 3. Tìm đường đi trên bản đồ",
+        "page_number": 120
+      },
+      {
+        "topic": "CHƯƠNG 1. BẢN ĐỒ – PHƯƠNG TIỆN THỂ HIỆN BỀ MẶT TRÁI ĐẤT",
+        "lesson": "Bài 4. Lược đồ trí nhớ",
+        "page_number": 123
+      },
+      {
+        "topic": "CHƯƠNG 2. TRÁI ĐẤT – HÀNH TINH CỦA HỆ MẶT TRỜI",
+        "lesson": "Bài 5. Vị trí Trái Đất trong hệ Mặt Trời. Hình dạng, kích thước của Trái Đất",
+        "page_number": 126
+      },
+      {
+        "topic": "CHƯƠNG 2. TRÁI ĐẤT – HÀNH TINH CỦA HỆ MẶT TRỜI",
+        "lesson": "Bài 6. Chuyển động tự quay quanh trục của Trái Đất và hệ quả",
+        "page_number": 128
+      },
+      {
+        "topic": "CHƯƠNG 2. TRÁI ĐẤT – HÀNH TINH CỦA HỆ MẶT TRỜI",
+        "lesson": "Bài 7. Chuyển động quanh Mặt Trời của Trái Đất và hệ quả",
+        "page_number": 132
+      },
+      {
+        "topic": "CHƯƠNG 2. TRÁI ĐẤT – HÀNH TINH CỦA HỆ MẶT TRỜI",
+        "lesson": "Bài 8. Thực hành xác định phương hướng ngoài thực tế",
+        "page_number": 135
+      },
+      {
+        "topic": "CHƯƠNG 3. CẤU TẠO CỦA TRÁI ĐẤT . VỎ TRÁI ĐẤT ",
+        "lesson": "Bài 9. Cấu tạo của Trái Đất. Các mảng kiến tạo. Động đất và núi lửa",
+        "page_number": 139
+      },
+      {
+        "topic": "CHƯƠNG 3. CẤU TẠO CỦA TRÁI ĐẤT . VỎ TRÁI ĐẤT ",
+        "lesson": "Bài 10. Quá trình nội sinh và ngoại sinh. Các dạng địa hình chính. Khoáng sản",
+        "page_number": 144
+      },
+      {
+        "topic": "CHƯƠNG 3. CẤU TẠO CỦA TRÁI ĐẤT . VỎ TRÁI ĐẤT ",
+        "lesson": "Bài 11. Thực hành đọc lược đồ địa hình tỉ lệ lớn và lát cắt địa hình đơn giản",
+        "page_number": 148
+      },
+      {
+        "topic": "CHƯƠNG 4. KHÍ HẬU VÀ BIẾN ĐỔI KHÍ HẬU",
+        "lesson": "Bài 12. Lớp vỏ khí. Khối khí. Khí áp và gió trên Trái Đất",
+        "page_number": 151
+      },
+      {
+        "topic": "CHƯƠNG 4. KHÍ HẬU VÀ BIẾN ĐỔI KHÍ HẬU",
+        "lesson": "Bài 13. Thời tiết và khí hậu. Các đới khí hậu trên Trái Đất",
+        "page_number": 155
+      },
+      {
+        "topic": "CHƯƠNG 4. KHÍ HẬU VÀ BIẾN ĐỔI KHÍ HẬU",
+        "lesson": "Bài 14. Biến đổi khí hậu và ứng phó với biến đổi khí hậu",
+        "page_number": 160
+      },
+      {
+        "topic": "CHƯƠNG 4. KHÍ HẬU VÀ BIẾN ĐỔI KHÍ HẬU",
+        "lesson": "Bài 15. Thực hành phân tích biểu đồ nhiệt độ và lượng mưa",
+        "page_number": 163
+      },
+      {
+        "topic": "CHƯƠNG 5. NƯỚC TRÊN TRÁI ĐẤT",
+        "lesson": "Bài 16. Thuỷ quyển. Vòng tuần hoàn nước. Nước ngầm, băng hà",
+        "page_number": 166
+      },
+      {
+        "topic": "CHƯƠNG 5. NƯỚC TRÊN TRÁI ĐẤT",
+        "lesson": "Bài 17. Sông và hồ",
+        "page_number": 170
+      },
+      {
+        "topic": "CHƯƠNG 5. NƯỚC TRÊN TRÁI ĐẤT",
+        "lesson": "Bài 18. Biển và đại dương",
+        "page_number": 173
+      },
+      {
+        "topic": "CHƯƠNG 6. ĐẤT VÀ SINH VẬT TRÊN TRÁI ĐẤT",
+        "lesson": "Bài 19. Lớp đất và các nhân tố hình thành đất. Một số nhóm đất điển hình",
+        "page_number": 178
+      },
+      {
+        "topic": "CHƯƠNG 6. ĐẤT VÀ SINH VẬT TRÊN TRÁI ĐẤT",
+        "lesson": "Bài 20. Sinh vật và sự phân bố các đới thiên nhiên. Rừng nhiệt đới",
+        "page_number": 182
+      },
+      {
+        "topic": "CHƯƠNG 6. ĐẤT VÀ SINH VẬT TRÊN TRÁI ĐẤT",
+        "lesson": "Bài 21. Thực hành tìm hiểu môi trường tự nhiên qua tài liệu và tham quan địa phương",
+        "page_number": 186
+      },
+      {
+        "topic": "CHƯƠNG 7. CON NGƯỜI VÀ THIÊN NHIÊN",
+        "lesson": "Bài 22. Dân số và phân bố dân cư",
+        "page_number": 189
+      },
+      {
+        "topic": "CHƯƠNG 7. CON NGƯỜI VÀ THIÊN NHIÊN",
+        "lesson": "Bài 23. Con người và thiên nhiên",
+        "page_number": 192
+      },
+      {
+        "topic": "CHƯƠNG 7. CON NGƯỜI VÀ THIÊN NHIÊN",
+        "lesson": "Bài 24. Thực hành tìm hiểu tác động của con người đến thiên nhiên",
+        "page_number": 196
+      }
+    ]
+  },
+  "SHS Lich su Dia li 7 CTST (Ruot IDT 28.2.25).pdf": {
+    "file": "SHS Lich su Dia li 7 CTST (Ruot IDT 28.2.25).pdf",
+    "toc_page_index": 4,
+    "items": [
+      {
+        "topic": "CHƯƠNG 1. CHÂU ÂU",
+        "lesson": "Bài 1. Thiên nhiên châu Âu",
+        "page_number": 97
+      },
+      {
+        "topic": "CHƯƠNG 1. CHÂU ÂU",
+        "lesson": "Bài 2. Đặc điểm dân cư, xã hội châu Âu",
+        "page_number": 102
+      },
+      {
+        "topic": "CHƯƠNG 1. CHÂU ÂU",
+        "lesson": "Bài 3. Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên châu Âu",
+        "page_number": 106
+      },
+      {
+        "topic": "CHƯƠNG 1. CHÂU ÂU",
+        "lesson": "Bài 4. Liên minh châu Âu",
+        "page_number": 109
+      },
+      {
+        "topic": "CHƯƠNG 2. CHÂU Á",
+        "lesson": "Bài 5. Thiên nhiên châu Á",
+        "page_number": 111
+      },
+      {
+        "topic": "CHƯƠNG 2. CHÂU Á",
+        "lesson": "Bài 6. Đặc điểm dân cư, xã hội châu Á",
+        "page_number": 117
+      },
+      {
+        "topic": "CHƯƠNG 2. CHÂU Á",
+        "lesson": "Bài 7. Bản đồ chính trị châu Á, các khu vực của châu Á",
+        "page_number": 120
+      },
+      {
+        "topic": "CHƯƠNG 2. CHÂU Á",
+        "lesson": "Bài 8. Thực hành: tìm hiểu các nền kinh tế lớn và kinh tế mới nổi ở châu Á",
+        "page_number": 127
+      },
+      {
+        "topic": "CHƯƠNG 3. CHÂU PHI",
+        "lesson": "Bài 9. Thiên nhiên châu Phi",
+        "page_number": 128
+      },
+      {
+        "topic": "CHƯƠNG 3. CHÂU PHI",
+        "lesson": "Bài 10. Đặc điểm dân cư, xã hội châu Phi",
+        "page_number": 133
+      },
+      {
+        "topic": "CHƯƠNG 3. CHÂU PHI",
+        "lesson": "Bài 11. Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên châu Phi",
+        "page_number": 136
+      },
+      {
+        "topic": "CHƯƠNG 3. CHÂU PHI",
+        "lesson": "Bài 12. Thực hành: sưu tầm tư liệu về Cộng hòa Nam Phi",
+        "page_number": 139
+      },
+      {
+        "topic": "CHƯƠNG 4. CHÂU MỸ",
+        "lesson": "Bài 13. Phát kiến ra châu Mỹ, vị trí địa lí và phạm vi châu Mỹ",
+        "page_number": 140
+      },
+      {
+        "topic": "CHƯƠNG 4. CHÂU MỸ",
+        "lesson": "Bài 14. Thiên nhiên và dân cư, xã hội Bắc Mỹ",
+        "page_number": 143
+      },
+      {
+        "topic": "CHƯƠNG 4. CHÂU MỸ",
+        "lesson": "Bài 15. Phương thức con người khai thác tự nhiên bền vững, một số trung tâm kinh tế của Bắc Mỹ",
+        "page_number": 150
+      },
+      {
+        "topic": "CHƯƠNG 4. CHÂU MỸ",
+        "lesson": "Bài 16. Thiên nhiên Trung và Nam Mỹ",
+        "page_number": 153
+      },
+      {
+        "topic": "CHƯƠNG 4. CHÂU MỸ",
+        "lesson": "Bài 17. Đặc điểm dân cư Trung và Nam Mỹ, vấn đề đô thị hoá, văn hoá Mỹ La-tinh",
+        "page_number": 157
+      },
+      {
+        "topic": "CHƯƠNG 4. CHÂU MỸ",
+        "lesson": "Bài 18. Vấn đề khai thác, sử dụng và bảo vệ rừng A-ma-dôn",
+        "page_number": 160
+      },
+      {
+        "topic": "CHƯƠNG 5. CHÂU ĐẠI DƯƠNG",
+        "lesson": "Bài 19. Thiên nhiên châu Đại Dương",
+        "page_number": 162
+      },
+      {
+        "topic": "CHƯƠNG 5. CHÂU ĐẠI DƯƠNG",
+        "lesson": "Bài 20. Đặc điểm dân cư, xã hội Ô-xtrây-li-a",
+        "page_number": 166
+      },
+      {
+        "topic": "CHƯƠNG 5. CHÂU ĐẠI DƯƠNG",
+        "lesson": "Bài 21. Phương thức con người khai thác, sử dụng và bảo vệ thiên nhiên ở Ô-xtrây-li-a",
+        "page_number": 170
+      },
+      {
+        "topic": "CHƯƠNG 6. CHÂU NAM CỰC",
+        "lesson": "Bài 22. Vị trí địa lí, lịch sử khám phá và nghiên cứu châu Nam Cực",
+        "page_number": 173
+      },
+      {
+        "topic": "CHƯƠNG 6. CHÂU NAM CỰC",
+        "lesson": "Bài 23. Thiên nhiên châu Nam Cực",
+        "page_number": 176
+      },
+      {
+        "topic": "Chủ đề chung 1",
+        "lesson": "Các cuộc đại phát kiến địa lí",
+        "page_number": 181
+      },
+      {
+        "topic": "Chủ đề chung 2",
+        "lesson": "Đô thị: Lịch sử và hiện tại",
+        "page_number": 187
+      }
+    ]
+  },
+  "SHS Lich su va Dia li 8 (Ruot ITB 14.3.2025)_(XN bia 3).pdf.pdf": {
+    "file": "SHS Lich su va Dia li 8 (Ruot ITB 14.3.2025)_(XN bia 3).pdf",
+    "toc_page_index": 4,
+    "items": [
+      {
+        "topic": "CHƯƠNG 1. ĐẶC ĐIỂM VỊ TRÍ ĐỊA LÍ, PHẠM VI LÃNH THỔ, ĐỊA HÌNH VÀ KHOÁNG SẢN VIỆT NAM",
+        "lesson": "Bài 1. Đặc điểm vị trí địa lí và phạm vi lãnh thổ",
+        "page_number": 96
+      },
+      {
+        "topic": "CHƯƠNG 1. ĐẶC ĐIỂM VỊ TRÍ ĐỊA LÍ, PHẠM VI LÃNH THỔ, ĐỊA HÌNH VÀ KHOÁNG SẢN VIỆT NAM",
+        "lesson": "Bài 2. Đặc điểm địa hình",
+        "page_number": 100
+      },
+      {
+        "topic": "CHƯƠNG 1. ĐẶC ĐIỂM VỊ TRÍ ĐỊA LÍ, PHẠM VI LÃNH THỔ, ĐỊA HÌNH VÀ KHOÁNG SẢN VIỆT NAM",
+        "lesson": "Bài 3. Ảnh hưởng của địa hình đối với sự phân hoá tự nhiên và khai thác kinh tế",
+        "page_number": 106
+      },
+      {
+        "topic": "CHƯƠNG 1. ĐẶC ĐIỂM VỊ TRÍ ĐỊA LÍ, PHẠM VI LÃNH THỔ, ĐỊA HÌNH VÀ KHOÁNG SẢN VIỆT NAM",
+        "lesson": "Bài 4. Đặc điểm chung của tài nguyên khoáng sản, sử dụng hợp lí tài nguyên khoáng sản",
+        "page_number": 109
+      },
+      {
+        "topic": "CHƯƠNG 1. ĐẶC ĐIỂM VỊ TRÍ ĐỊA LÍ, PHẠM VI LÃNH THỔ, ĐỊA HÌNH VÀ KHOÁNG SẢN VIỆT NAM",
+        "lesson": "Bài 5. Thực hành: Phân tích đặc điểm phân bố các loại khoáng sản chủ yếu",
+        "page_number": 113
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐẶC ĐIỂM KHÍ HẬU VÀ THUỶ VĂN VIỆT NAM",
+        "lesson": "Bài 6. Đặc điểm khí hậu",
+        "page_number": 114
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐẶC ĐIỂM KHÍ HẬU VÀ THUỶ VĂN VIỆT NAM",
+        "lesson": "Bài 7. Thực hành: Vẽ và phân tích biểu đồ khí hậu",
+        "page_number": 118
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐẶC ĐIỂM KHÍ HẬU VÀ THUỶ VĂN VIỆT NAM",
+        "lesson": "Bài 8. Đặc điểm thuỷ văn",
+        "page_number": 119
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐẶC ĐIỂM KHÍ HẬU VÀ THUỶ VĂN VIỆT NAM",
+        "lesson": "Bài 9. Tác động của biến đổi khí hậu đối với khí hậu và thuỷ văn Việt Nam",
+        "page_number": 124
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐẶC ĐIỂM KHÍ HẬU VÀ THUỶ VĂN VIỆT NAM",
+        "lesson": "Bài 10. Vai trò của tài nguyên khí hậu và tài nguyên nước",
+        "page_number": 127
+      },
+      {
+        "topic": "CHƯƠNG 3. ĐẶC ĐIỂM THỔ NHƯỠNG VÀ SINH VẬT VIỆT NAM",
+        "lesson": "Bài 11. Đặc điểm chung và sự phân bố của lớp phủ thổ nhưỡng",
+        "page_number": 131
+      },
+      {
+        "topic": "CHƯƠNG 3. ĐẶC ĐIỂM THỔ NHƯỠNG VÀ SINH VẬT VIỆT NAM",
+        "lesson": "Bài 12. Sử dụng hợp lí tài nguyên đất",
+        "page_number": 134
+      },
+      {
+        "topic": "CHƯƠNG 3. ĐẶC ĐIỂM THỔ NHƯỠNG VÀ SINH VẬT VIỆT NAM",
+        "lesson": "Bài 13. Đặc điểm của sinh vật và vấn đề bảo tồn đa dạng sinh học",
+        "page_number": 138
+      },
+      {
+        "topic": "CHƯƠNG 4. BIỂN ĐẢO VIỆT NAM",
+        "lesson": "Bài 14. Vị trí địa lí Biển Đông, các vùng biển của Việt Nam",
+        "page_number": 142
+      },
+      {
+        "topic": "CHƯƠNG 4. BIỂN ĐẢO VIỆT NAM",
+        "lesson": "Bài 15. Đặc điểm tự nhiên, môi trường và tài nguyên vùng biển đảo Việt Nam",
+        "page_number": 148
+      },
+      {
+        "topic": "Chủ đề 1",
+        "lesson": "Văn minh châu thổ sông Hồng và sông Cửu Long",
+        "page_number": 156
+      },
+      {
+        "topic": "Chủ đề 2",
+        "lesson": "Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+        "page_number": 162
+      }
+    ]
+  },
+  "SHS LICH SU DIA LI 9 CTST (ruot ITB 14.02.25).pdf": {
+    "file": "SHS LICH SU DIA LI 9 CTST (ruot ITB 14.02.25).pdf",
+    "toc_page_index": 4,
+    "items": [
+      {
+        "topic": "CHƯƠNG 1. Địa lí dân cư Việt Nam",
+        "lesson": "Bài 1. Dân cư và dân tộc, chất lượng cuộc sống",
+        "page_number": 130
+      },
+      {
+        "topic": "CHƯƠNG 1. Địa lí dân cư Việt Nam",
+        "lesson": "Bài 2. Phân bố dân cư và các loại hình quần cư",
+        "page_number": 133
+      },
+      {
+        "topic": "CHƯƠNG 1. Địa lí dân cư Việt Nam",
+        "lesson": "Bài 3. Thực hành: Phân tích vấn đề việc làm ở địa phương",
+        "page_number": 136
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ Việt Nam",
+        "lesson": "Bài 4. Nông nghiệp, lâm nghiệp, thuỷ sản",
+        "page_number": 137
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ Việt Nam",
+        "lesson": "Bài 5. Thực hành: Viết báo cáo về một số mô hình sản xuất nông nghiệp có hiệu quả",
+        "page_number": 144
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ Việt Nam",
+        "lesson": "Bài 6. Công nghiệp",
+        "page_number": 145
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ Việt Nam",
+        "lesson": "Bài 7. Thực hành: Xác định các trung tâm công nghiệp chính ở nước ta",
+        "page_number": 151
+      },
+      {
+        "topic": "CHƯƠNG 2. ĐỊA LÍ CÁC NGÀNH KINH TẾ Việt Nam",
+        "lesson": "Bài 8. Dịch vụ",
+        "page_number": 152
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 9. Vùng Trung du và miền núi Bắc Bộ",
+        "page_number": 159
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 10. Thực hành: Vẽ sơ đồ thể hiện các thế mạnh về tự nhiên để phát triển kinh tế – xã hội của vùng Trung du và miền núi Bắc Bộ",
+        "page_number": 166
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 11. Vùng Đồng bằng sông Hồng",
+        "page_number": 167
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 12. Thực hành: Sưu tầm tư liệu và trình bày về vùng kinh tế trọng điểm Bắc Bộ",
+        "page_number": 175
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 13. Bắc Trung Bộ",
+        "page_number": 176
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 14. Thực hành: Tìm hiểu vấn đề phòng chống thiên tai và ứng phó với biến đổi khí hậu ở Bắc Trung Bộ",
+        "page_number": 184
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 15. Duyên hải Nam Trung Bộ",
+        "page_number": 185
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 16. Thực hành: Phân tích ảnh hưởng của hạn hán và sa mạc hoá đối với phát triển kinh tế – xã hội ở vùng khô hạn Ninh Thuận – Bình Thuận",
+        "page_number": 193
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 17. Vùng Tây Nguyên",
+        "page_number": 194
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 18. Thực hành: Vấn đề môi trường trong phát triển kinh tế – xã hội ở Tây Nguyên",
+        "page_number": 201
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 19. Vùng Đông Nam Bộ",
+        "page_number": 202
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 20. Thực hành: Viết báo cáo về vùng kinh tế trọng điểm phía Nam",
+        "page_number": 210
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 21. Vùng Đồng bằng sông Cửu Long",
+        "page_number": 211
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 22. Thực hành: Phân tích tác động của biến đổi khí hậu đối với Đồng bằng sông Cửu Long",
+        "page_number": 219
+      },
+      {
+        "topic": "CHƯƠNG 3. SỰ PHÂN HOÁ LÃNH THỔ",
+        "lesson": "Bài 23. Phát triển tổng hợp kinh tế và bảo vệ tài nguyên, môi trường biển đảo",
+        "page_number": 220
+      },
+      {
+        "topic": "Chủ đề 1. Đô thị",
+        "lesson": "Lịch sử và hiện tại",
+        "page_number": 227
+      },
+      {
+        "topic": "Chủ đề 2. Văn minh châu thổ sông Hồng và sông Cửu Long",
+        "lesson": null,
+        "page_number": 234
+      },
+      {
+        "topic": "Chủ đề 3. Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông",
+        "lesson": null,
+        "page_number": 240
+      }
+    ]
+  }
+}
